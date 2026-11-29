@@ -1,0 +1,43 @@
+{
+  "instructions": "Download each file using the export_url. Each link expires 24 hours after it is created and may stop working before then once it has been used, so download each file completely when you open its link.",
+  "created_at": "2026-11-24T20:18:26.743690+00:00",
+  "total_files": 5,
+  "data_files": [
+    {
+      "batch_index": 0,
+      "export_url": "https://claude.ai/export/72f94bf3-85e5-4645-b593-b1680bd2ad66/download/6019b550b33bfef84bc9ea83f8abb362",
+      "category": "light_metadata",
+      "part": 0,
+      "filename": "light_metadata-000.zip"
+    },
+    {
+      "batch_index": 1,
+      "export_url": "https://claude.ai/export/72f94bf3-85e5-4645-b593-b1680bd2ad66/download/64dccc3887bb0970fc612d7322851db3",
+      "category": "memories",
+      "part": 0,
+      "filename": "memories-000.zip"
+    },
+    {
+      "batch_index": 2,
+      "export_url": "https://claude.ai/export/72f94bf3-85e5-4645-b593-b1680bd2ad66/download/78de57b8207d70f9315d7677294dacc9",
+      "category": "feedback",
+      "part": 0,
+      "filename": "feedback-000.zip"
+    },
+    {
+      "batch_index": 3,
+      "export_url": "https://claude.ai/export/72f94bf3-85e5-4645-b593-b1680bd2ad66/download/9f668d48d24ccbfd61dffd8a975e7b56",
+      "category": "frames",
+      "part": 0,
+      "filename": "frames-000.zip"
+    },
+    {
+      "batch_index": 4,
+      "export_url": "https://claude.ai/export/72f94bf3-85e5-4645-b593-b1680bd2ad66/download/00f679813ce77c7d0ce5e2a68e8944e0",
+      "category": "conversations",
+      "part": 0,
+      "filename": "conversations-000.zip"
+    }
+  ],
+  "version": "1.0"
+}

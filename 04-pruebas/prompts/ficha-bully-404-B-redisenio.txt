@@ -1,0 +1,64 @@
+MODO: CREAR
+
+ROL: estudiante del grupo de bullys, 19 años. Look juvenil de estudiante
+  bully — sin bata, sin blazer, sin credenciales, sin aire de staff.
+
+PELO Y TOPE DE LARGO: forma y construcción del pelo igual que imagen-2
+  (solo el pelo). Pelo despeinado / puntiagudo del tono oscuro. Tope:
+  llega a los hombros y no pasa de ahí; no cubre el cuello de la ropa.
+  El flequillo tapa el ojo izquierdo del personaje (el derecho del
+  espectador). Sin orejas de animal.
+
+MARCA EN EL PELO: "404" pintado plano sobre el lado izquierdo del pelo
+  (izquierda del personaje), siguiendo el mechón. Solo el número. Dos
+  rellenos duros con corte horizontal limpio: mitad superior verde claro
+  #8FD39A, mitad inferior verde oscuro #3E8F5A. Sin degradado.
+
+CARA (3 rasgos) — prueba 1, smug suave / teen:
+  1) ojo visible medio abierto (ni redondo ni muy entrecerrado), mirada
+     de “te estoy midiendo”, pupila del tono oscuro;
+  2) boca cerrada en mueca lateral smug (sin dientes visibles);
+  3) una ceja un poco más alta que la otra.
+  Cara original: NO usar imagen-11.
+
+ROPA:
+  - Hoodie flojo de estudiante, un solo fill verde cian pastel apagado
+    #7EB8B0 (NO el verde de imagen-7 / Grace). Capucha caída a la
+    espalda; sin cordones, sin cierre, sin logos ni rombos.
+  - Shorts escolares del tono oscuro #2f3952, corte flojo de bully;
+    terminan arriba de la rodilla; las piernas se ven.
+  - Sin corbata, sin blazer, sin polo formal.
+
+MANOS Y OBJETOS: brazos y manos en off-white / gris muy claro de
+  estudiante (NO oscuros de profesor; no imagen-4). Manos angulares,
+  dedos cortos, pulgar visible, sin guantes. Mano derecha: cuchillo
+  pequeño, hoja gris clara, mango #2f3952, apuntando hacia abajo. Mano
+  izquierda: abierta y vacía. Ningún otro objeto.
+
+ZAPATOS: del tono oscuro, igual que imagen-1. Shorts y piernas no los
+  tapan.
+
+COMPLEXIÓN: masculina, delgada y alargada, de estudiante teen. Hombros
+  apenas más anchos que la cadera. Cabeza ligeramente grande respecto al
+  cuerpo. Igual que imagen-2 (solo la complexión).
+
+POSE: tres cuartos, peso sobre una pierna, cabeza ligeramente ladeada,
+  brazo del cuchillo relajado a un costado. Actitud relajada, smug y
+  calculadora (no sonrisa abierta).
+
+HEX OSCURO: #2f3952
+
+MICRO-COLORES (3): verde cian pastel del hoodie #7EB8B0; verde claro
+  #8FD39A y verde oscuro #3E8F5A del "404".
+
+TEXTO: solo "404" en el pelo. Ningún otro texto ni letras en la ropa.
+
+SOMBRA EN PRENDAS: una mancha dura sutil en el costado derecho del
+  hoodie. Shorts sin mancha.
+
+DETALLES DE VIDA: máx. 2: un mechón suelto del flequillo y un pliegue
+  leve en una manga del hoodie.
+
+REFERENCIAS A ADJUNTAR:
+  imagen-2 (pelo + complexión) · imagen-1 (zapatos)
+  (sin imagen-11 en esta prueba de cara; sin imagen-4 / 7 / 9)

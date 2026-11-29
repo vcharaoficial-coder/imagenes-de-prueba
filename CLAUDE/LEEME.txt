@@ -1,0 +1,17 @@
+Export Claude — carpeta lista: /mnt/trabajo-aislado/SKILLS/CLAUDE
+
+Las URLs de export requieren sesión iniciada en claude.ai.
+Desde aquí (sin cookies) solo bajaba HTML de login, no los ZIP reales.
+
+Qué hacer (rápido):
+1. En el navegador, con sesión abierta en Claude, abrí cada export_url
+   del export-manifest.json (o usá la página de descarga del export).
+2. Guardá los 5 ZIP en ESTA carpeta con estos nombres:
+   - light_metadata-000.zip
+   - memories-000.zip
+   - feedback-000.zip
+   - frames-000.zip
+   - conversations-000.zip
+3. Avisame y los descomprimo / organizo.
+
+Importante: cada link caduca en ~24h y a veces tras un solo uso.

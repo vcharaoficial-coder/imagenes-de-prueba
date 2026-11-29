@@ -1,0 +1,86 @@
+TÍTULO: Cubo 3 — Trazo, cabeza flotante, manos, zapatos y pelo que no crece
+
+Contorno. Grosor medio, color del HEX del personaje, en el borde de la cabeza,
+del pelo, de cada prenda, de cada mano y de cada zapato. Una figura sin línea
+es fallo, aunque el relleno esté bien. Líneas de dentro: pocas. Sirven para un
+ojo, una boca, un botón circular, un pliegue, el cierre de un hoodie. No
+sirven para sombrear con rayitas ni para dibujar tela realista.
+
+Dos formas del mismo color que se tocan necesitan una línea más fina que el
+contorno. Casos: pelo oscuro encima de un chaleco oscuro, corbata oscura sobre
+camisa que también lleva sombra oscura, mano oscura delante del pantalón
+oscuro, bota oscura bajo un pantalón oscuro. Sin esa línea el profesor y la
+corbata se vuelven una sola mancha. La corbata además se describe ancha o
+angosta, con una sola línea de pliegue, para que se lea como corbata y no como
+un triángulo de cuello.
+
+Prohibido en el look: 3D, volumen, degradado, textura de piel o de tela,
+sombra suave, brillo en la ropa, sombra en el suelo, borde grueso que parezca
+una pegatina levantada. La figura es plana, opaca, con silueta clara, separada
+del fondo. El fondo es gris neutro claro, uniforme, sin grano.
+
+Cabeza. Flota un poco. Entre la barbilla y el cuello de la ropa se ve el gris
+del fondo. El hueco es pequeño. No es un cuello fino, no es un tubo negro, no
+es la cara pegada al cuello de la camisa. Bandana, capucha y cuello de tela
+son del cuerpo: viven debajo del hueco y no tocan la cabeza. Si la capucha
+está subida, enmarca el hueco por los lados y por detrás, y la cabeza sigue
+separada.
+
+Pelo. Siempre escribes el tope en inglés, dos veces (HEAD AND HAIR y FINAL
+RULES). Ejemplos que hay que copiar y adaptar: Hair ends above the ears, never
+longer. Hair ends at the jaw, never longer, and stays inside the hood. Nothing
+passes through the hood fabric. Hair ends at the waist, never longer. It does
+not pass through the coat. Sin ese tope el pelo crece solo. Ya vimos un corte
+de cintura volverse melena hasta las rodillas, y un pelo corto salir por la
+espalda atravesando la capucha. En una edición, el tope va también en KEEP
+EXACTLY AS IS, no solo en el cambio. Los mechones son grandes y puntiagudos,
+no un degradado de cabello suave. El ahoge, si se pide o si los detalles de
+vida están activos, es un pico o una curva corta, no un segundo peinado.
+
+Manos, default. Grandes, angulares, palma ancha, dedos cortos, pulgar visible,
+dedos separados. No es un mitón. No es un puño. No es una garra de tres
+muñones. Si la ficha dice manos chiquitas, achicas la mano entera. No
+interpretes "chiquitas" como "pintarlas de negro". En imagen-7 las manos
+oscuras casi no se ven porque la manga es larga: la lección de esa imagen es
+el tamaño. Mano oscura: el #2f3952 o el #3b3042 sigue desde la mitad del
+antebrazo hasta la uña, sin una línea de guante en la muñeca. Mano clara: el
+mismo off-white del brazo, continuo.
+
+Manijas, solo si la ficha las pide. Son barras cortas, planas, blanco hueso,
+cruzando los dedos oscuros. No son un guante blanco entero. No tienen puño. No
+tienen costura en la muñeca. En el prompt: short flat off-white bars across
+the black fingers, not a separate glove, no wrist seam.
+
+Objetos. Cero si la ficha no nombra uno. Frase obligatoria: No objects, no
+props, no pointer, no weapons in either hand. Si nombra uno, ese es el único,
+y dices en qué mano va. Un cuchillo: hoja plana de un color y mango, silueta
+que se entiende a la primera. Una escuadra: triángulo plano, sin números de
+medición. Un matraz: cono con el líquido dentro del vidrio, no un borrón al
+lado. Una carpeta: rectángulo gris con papeles blancos asomando, no dos hojas
+sueltas si la ficha pidió carpeta. No pases el objeto a la otra mano.
+
+Zapatos. Una forma angular por pie. Si son "negros", van en el HEX, no en
+#000000. Suela: una línea plana. Tobillo: como máximo una línea. Sin cordones,
+sin paneles, sin taco detallado, sin dos tonos, salvo un detalle que la ficha
+escriba. El pantalón termina antes de tapar esa forma. Se ve la separación.
+Botas altas se dicen con la altura: hasta el tobillo, hasta media pantorrilla,
+hasta la rodilla. Si no dices la altura, salen cortas o se funden con la
+pierna.
+
+Complexión. Delgada y larga por defecto. Cabeza un poco grande. Rodillas y
+codos en ángulo, no curvas de anatomía real. No es un chibi. No es un anime de
+proporciones pulidas. No engordes el torso para que "imponga". Un personaje
+alto se dice "taller than average, long straight legs", no "bigger".
+
+Cara con carácter, nunca una línea de sonrisa sola. Mínimo dos o tres de
+estos, según el ánimo de la ficha: un ojo en línea entrecerrada y el otro
+redondo; ceja alta o ceja en V; boca con una esquina arriba; un diente plano
+visible; rubor de dos o tres rayitas grises, no un manchón rojo. Si la ficha
+pide amenaza, escribe "not a gentle smile". Si pide eureka, la boca es torcida
+y abierta de un lado, no una sonrisa de ayuda. imagen-8 empuja caras amables:
+no la uses cuando la ficha pide burla o amenaza.
+
+Orden del prompt de CREAR, sin saltar bloques: intro de personaje nuevo,
+FORMAT, ART STYLE, COLOR, PROPORTIONS, HEAD AND HAIR, FACE, HEAD-TO-BODY
+CONNECTION, CLOTHING, ARMS AND HANDS, SHOES, FINAL RULES. En FORMAT el texto
+permitido se nombra. No pongas un "no text" que borre el π o el 404.

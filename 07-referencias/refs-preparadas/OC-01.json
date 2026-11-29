@@ -1,0 +1,18 @@
+{
+  "id": "OC-01",
+  "status": "libre_uso_ancla_estilo",
+  "canon": false,
+  "source": "/home/vchara/.cursor/projects/mnt-trabajo-aislado-SKILLS/assets/12-aa49680a-51bb-4e7e-907c-cdd3dfc13ace.jpg",
+  "full": "full-limpias/ancla-oc01-full.png",
+  "style_anchor": "set-dorado/ancla-estilo-oc01.png",
+  "crops": [
+    "oc01-pie-plumilla.png",
+    "oc01-bota-franja.png",
+    "oc01-pelo-laminas.png",
+    "oc01-cuernos.png",
+    "oc01-paleta-accesorio.png",
+    "oc01-abrigo-lineas.png",
+    "oc01-mano-oscura.png"
+  ],
+  "notas": "Personaje propio aprobado. Usar como Image 1 style anchor. No copiar identidad a otros OCs salvo EDITAR/CALIBRAR."
+}

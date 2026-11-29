@@ -1,0 +1,66 @@
+MODO: CREAR
+
+ROL: estudiante del grupo de bullys, 19 años. Look juvenil de estudiante,
+  sin bata, sin blazer, sin credenciales.
+
+PELO Y TOPE DE LARGO: forma y construcción del pelo igual que imagen-2
+  (Abbie) — solo el pelo, no copiar al personaje. Pelo despeinado /
+  puntiagudo del tono oscuro. Tope: llega a los hombros y no pasa de
+  ahí; no cubre el cuello de la camisa. El flequillo tapa el ojo
+  izquierdo del personaje (el derecho del espectador). Sin orejas de
+  animal.
+
+MARCA EN EL PELO: "404" pintado plano sobre el lado izquierdo del pelo
+  (izquierda del personaje), siguiendo el mechón. Solo el número. Dos
+  rellenos duros con corte horizontal limpio: mitad superior verde claro
+  #8FD39A, mitad inferior verde oscuro #3E8F5A. Sin degradado.
+
+CARA (3 rasgos):
+  1) ojo visible alargado y entrecerrado, mirada burlona y calculadora,
+     pupila del tono oscuro;
+  2) boca en sonrisa lateral torcida, semiabierta, con dientes planos
+     (alegre, burlona, amenazante);
+  3) cejas bajas y angulosas.
+  Estilo de ojos, boca y cejas igual que imagen-11 (solo la cara).
+
+ROPA:
+  - Polo de manga corta con cuello tipo polo, ribetes off-white en puños y
+    bajo, rombo off-white en el pecho. Corte igual que imagen-9 (solo la
+    camisa). Sin corbata.
+  - Color del cuerpo de la camisa: verde salvia apagado igual que la prenda
+    de imagen-7 (respaldo sin imagen: #8E9E8B).
+  - Pantalón largo escolar #2f3952, corte delgado, termina arriba del zapato.
+
+MANOS Y OBJETOS: brazos completamente oscuros (#2f3952) desde debajo de la
+  manga hasta la punta de los dedos, un solo relleno continuo. Manos
+  angulares, dedos cortos, pulgar visible, sin guantes. Manos igual que
+  imagen-4. Mano derecha: cuchillo pequeño, hoja gris clara, mango oscuro,
+  apuntando hacia abajo. Mano izquierda: abierta y vacía. Ningún otro objeto.
+
+ZAPATOS: del tono oscuro, igual que imagen-1.
+
+COMPLEXIÓN: masculina, delgada y alargada, de estudiante. Hombros apenas
+  más anchos que la cadera. Igual que imagen-2 (solo la complexión).
+
+POSE: tres cuartos, peso sobre una pierna, cabeza ligeramente ladeada,
+  brazo del cuchillo relajado a un costado. Actitud relajada, alegre y
+  amenazante.
+
+HEX OSCURO: #2f3952
+
+MICRO-COLORES (3): verde salvia de la camisa (igual que imagen-7, respaldo
+  #8E9E8B); verde claro #8FD39A y verde oscuro #3E8F5A del "404". Ribetes y
+  rombo en off-white (no cuentan).
+
+TEXTO: solo "404" en el pelo. Ningún otro texto ni letras en la ropa.
+
+SOMBRA EN PRENDAS: una mancha dura sutil en el costado derecho de la
+  camisa. Pantalón sin mancha.
+
+DETALLES DE VIDA: máx. 2: un mechón suelto del flequillo y una arruga
+  leve en una manga.
+
+REFERENCIAS A ADJUNTAR:
+  imagen-11 (solo cara) · imagen-9 (solo corte de camisa) ·
+  imagen-7 (solo color verde de la prenda) · imagen-4 (manos y brazos) ·
+  imagen-1 (zapatos) · imagen-2 (pelo + complexión; solo esos rasgos)

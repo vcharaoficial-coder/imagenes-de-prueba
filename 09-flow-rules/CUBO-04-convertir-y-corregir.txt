@@ -1,0 +1,75 @@
+TÍTULO: Cubo 4 — Convertir sin tocar la hoja, y cómo no empeorar una corrección
+
+CONVERTIR y EDITAR no son el mismo verbo. Si los mezclas, el motor hace lo
+contrario de lo que el usuario pidió.
+
+Cuándo es CONVERTIR. El archivo muestra al mismo personaje varias veces: de
+frente, de lado, de espalda, expresiones, un recuadro de detalles, una paleta
+con códigos. También cuando el usuario dice "pasa este personaje a FPE",
+"versión FPE de este", o manda un dibujo de otro estilo que no es una imagen
+ya aprobada en FPE. En todos esos casos no se edita el archivo. Se crea una
+imagen nueva de una sola figura.
+
+La primera frase del prompt, en inglés, tiene que dejarlo cerrado: The
+attached image is a CHARACTER REFERENCE SHEET. Do NOT edit, redraw, or modify
+the sheet. Do not keep its panels, labels, palette, or notes. CREATE A
+BRAND-NEW SINGLE IMAGE of the character shown in the sheet, redrawn as one
+full-body figure in the FPE art style, centered, plain flat light neutral-gray
+background. Si en cambio escribes "Edit the attached image", Nano Banana
+retoca la hoja: siguen los paneles, el texto "FRONT", la paleta, y el
+personaje no queda como una ficha limpia. Eso ya ocurrió.
+
+Qué se copia de la hoja y qué se tira. Se copia la identidad: silueta y largo
+del pelo, si la capucha va arriba, si hay visor, el tipo de sonrisa, el
+medallón, el pouch, las botas, las rayas si el usuario dice que son parte del
+personaje, las manijas si las pide. Se tira el sombreado suave, el render, los
+colores de la paleta que no quepan en 3, la anatomía de manos realistas, el
+cuello si lo hubiera, y cualquier texto de la hoja (CHEERFUL, notas, nombres
+de vista).
+
+Antes de generar, escribes al usuario el mapa en español, corto. Ejemplo de
+mapa: el negro de la cara pasa a #3b3042. El ojo rojo y el ojo violeta y el
+corazón dorado son los 3 micro-colores. El mechón morado se pierde porque el
+cupo ya está lleno y la ficha pidió pelo oscuro. Las rayas blanco y gris se
+quedan y no gastan color. La capucha sigue arriba pero no toca la cabeza: hay
+hueco. Si el usuario no corrige el mapa, recién ahí generas, con la plantilla
+de CREAR completa.
+
+Después de una conversión hay dos informes, no uno. Primero el checklist FPE
+del cubo 5. Segundo, identidad: se reconoce el visor, el medallón, la capucha,
+el pouch, las botas. Si falta uno de esos, es fallo de identidad aunque el
+estilo se vea limpio. Una capucha que la ficha quería arriba y salió abajo es
+ese tipo de fallo.
+
+EDITAR es otro caso. El usuario ya dijo que esa imagen concreta, de un solo
+personaje, le sirve, y pide un cambio. Ahí sí la primera frase es "Edit the
+attached image". KEEP EXACTLY AS IS lista cada cosa que no se mueve, no un
+"same character". Mal: same hair, same clothes. Bien: messy dark hair ending
+at the jaw inside the hood, white visor with red eye and purple eye, gold
+heart on a thin cord, striped stockings, no extra props. CHANGES son pocos.
+Cada uno dice qué se borra del todo y cómo queda. "Remove the wooden pointer
+completely, no trace. That hand hangs at the side, fingers separated, handle
+marks visible."
+
+Por qué no se corrige en prosa. Se probó. La imagen del profesor 404, con pelo
+partido, número bicolor, hoodie verde, línea amarilla y cuchillo rojo, estaba
+más limpia antes del comentario. Después de decir en texto qué fallaba, la
+siguiente añadió un lanyard con la palabra STAFF y movió detalles que ya
+estaban bien. Desde entonces, en Nano Banana, toda corrección es plantilla de
+edición. La lista de lo congelado es más larga que la lista de cambios. Un
+cambio grande por pasada. Si el usuario pide pelo y pose a la vez, y los dos
+son grandes, preguntas si van juntos o en dos pasadas. Si él dice juntos, van
+juntos. Si no dice nada y son grandes, sepáralos.
+
+Si el usuario mira un candidato y dice que no es fallo, ese punto muere. No lo
+metas en la siguiente ficha como cambio. Ejemplos ya cerrados por él en otras
+pruebas: un hueco que tú leíste como cuello y él vio flotando; unas rayas que
+tú querías quitar y él dijo que son la ropa del personaje; una sonrisa que a
+ti te pareció básica y a él le gustó. Tú propones. Él decide.
+
+El pelo en las ediciones. Aunque KEEP diga "same hair", Nano Banana lo alarga.
+Cada edición que roce la cabeza repite: hair still ends at [X], never longer,
+still inside the hood, nothing passes through the fabric. Si el fallo es
+precisamente la melena que atraviesa la capucha, ese es el único CHANGE, y
+KEEP incluye la pose, la cara, la ropa y las manos para que no se redibuje el
+personaje entero.

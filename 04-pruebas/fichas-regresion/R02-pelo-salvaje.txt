@@ -1,0 +1,22 @@
+MODO: CREAR
+ROL: estudiante del grupo de bullys
+VIBRA / EXPRESIÓN: alegre burlón, mueca lateral simple
+PRESET DE PELO: salvaje (6–8 puntas grandes), tope a media espalda,
+  fill #3B3042. Cero pelitos sueltos.
+MARCA EN EL PELO: "404" pintado plano, un fill #C45C5C
+CARA: (1) ojo ranura simple (2) mueca corta (3) una ceja trazo corto
+ROPA: camisa #E1E3DE; vest #3B3042; shorts claros #E1E3DE
+MANOS: claras; mano derecha lápiz plano doodle; izquierda vacía
+ZAPATOS: #3B3042 sólidos
+PRESET DE COMPLEXIÓN: media-delgada
+POSE: frontal relajada
+VARIANTE DE CABEZA: a) flotante
+HEX OSCURO: #3B3042
+MICRO-COLORES: (1) #C45C5C del 404
+TEXTO: solo 404
+SOMBRA EN PRENDAS: una mancha #8AA0A0 en el vest
+DETALLES DE VIDA: no
+REFERENCIAS (máx 3, orden):
+  Image 1 = pelo-abbie.png (solo masas de pelo, no cara)
+  Image 2 = manos-claras-abbie.png (solo manos)
+  Image 3 = zapatos-claire-sin-gato.png (solo zapatos)

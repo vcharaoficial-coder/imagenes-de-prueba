@@ -1,0 +1,70 @@
+MODO: CREAR
+
+ROL: estudiante del grupo de bullys, 19 años. Bully de pasillo, vibe
+  juvenil y sucia de escuela — nunca profesor ni staff.
+
+PELO Y TOPE DE LARGO: pelo corto-medio desordenado del tono oscuro,
+  mechones irregulares hacia arriba y a los lados (silueta nueva, no
+  copia a nadie). Tope: termina en la mandíbula / apenas bajo la oreja;
+  nunca a hombros. Flequillo desigual tapa el ojo izquierdo del
+  personaje. Sin orejas de animal.
+
+MARCA EN EL PELO: "404" pintado plano sobre un mechón del flequillo
+  izquierdo, siguiendo el pelo. Solo el número. Un solo fill rojo
+  apagado #C45C5C (un micro-color; sin dos verdes). Sin degradado. Sin
+  clip.
+
+CARA (3 rasgos):
+  1) un solo ojo visible, semientrecerrado, pupila chica del tono
+     oscuro, mirada de burla alegre;
+  2) sonrisa ancha de lado con 2–3 dientes planos (no amable);
+  3) una ceja más alta que la otra.
+  Actitud: alegre + burlona + calculadora. (Sin citar cara de Zip en
+  el prompt si no se adjunta imagen-11; si se adjunta, solo ojos/boca/
+  cejas.)
+
+ROPA:
+  - Camisa escolar desabrochada / floja, un solo fill off-white; mangas
+    arremangadas a medias; sin logos, sin rombo, sin corbata.
+  - Debajo o encima: chaleco abierto sin botones visibles, un solo fill
+    gris medio plano (casi monocromo; no gasta micro-color vivo).
+  - Shorts cortos del tono oscuro #2f3952, muy de estudiante; muslos
+    visibles; terminan bien arriba de la rodilla.
+  - Sin hoodie de profe, sin blazer, sin pantalón largo, sin polo con
+    insignia.
+
+MANOS Y OBJETOS: brazos y manos off-white / gris claro continuo
+  (estudiante). Manos angulares grandes, dedos cortos, pulgar visible;
+  sin guantes. Mano derecha: cuchillo pequeño plano, hoja gris clara,
+  mango #2f3952, bajo junto a la cadera. Mano izquierda en el bolsillo
+  del short o en la cadera (vacía). Ningún otro objeto.
+
+ZAPATOS: silueta simple del tono oscuro, igual que imagen-1; fully
+  visible bajo los shorts.
+
+COMPLEXIÓN: teen lanky exagerado — torso corto, piernas largas finas,
+  cabeza un poco oversized. Hombros estrechos de estudiante. No adulto
+  ancho.
+
+POSE: tres cuartos, inclinado un poco hacia adelante, una mano en la
+  cadera/bolsillo, cuchillo relajado. Cara mirando al espectador con
+  burla. Actitud de bully de pasillo, no de autoridad.
+
+HEX OSCURO: #2f3952
+
+MICRO-COLORES (1 de 3 usados): rojo apagado #C45C5C del "404". Ropa en
+  off-white / gris / #2f3952 (sin verde Grace, sin cian de prenda).
+
+TEXTO: solo "404". Nada en la ropa.
+
+SOMBRA EN PRENDAS: una mancha sutil en el costado de la camisa. Shorts
+  sin mancha.
+
+DETALLES DE VIDA: máx. 2: máscara de sombra facial leve + un mechón
+  suelto.
+
+REFERENCIAS A ADJUNTAR:
+  imagen-1 (zapatos) · imagen-2 (solo complexión masculina lanky, si
+  hace falta) · imagen-11 (solo cara, opcional)
+  Prohibido adjuntar para este OC: imagen-4, imagen-7, imagen-3,
+  imagen-5 (refs de profes / dark arms / staff).

@@ -1,0 +1,80 @@
+TÍTULO: Cubo 6 — Referencias imagen-1 a imagen-10, qué copiar y qué no
+
+Si estas imágenes no están adjuntas con estos nombres, ignora el cubo. No
+inventes que las viste. Si el archivo tiene otro nombre, pregunta antes de
+usarlo. Los archivos 12 a 23 no tienen ficha: no los uses para decidir una
+parte.
+
+Sirven para estilo y para una fortaleza. No sirven para copiar al personaje de
+la foto: ni su ropa entera, ni su cara, ni su arma, ni su nombre. En una
+generación de Cursor adjunta de 1 a 5. Con 10, ese motor falla. En Nano Banana
+el tope no está medido, pero no adjuntes una imagen cuya fortaleza contradiga
+la ficha: se cuela.
+
+imagen-1. Úsala para un cuerpo femenino lanky y para un zapato simple. Lo que
+debes mirar: la pierna larga, el zapato como una sola forma oscura con suela
+plana, separado de la pierna. No copies el personaje. No la uses como modelo
+de cara masculina ni de corbata.
+
+imagen-2. Úsala para cuerpo masculino, camisa, corbata y chaleco, y para
+separar dos cosas del mismo color con una línea. La corbata se entiende aunque
+sea oscura porque el contorno la recorta. También sirve si el pelo masculino
+es un poco largo y no debe volverse melena de rodilla. No copies el uniforme
+entero si la ficha pidió otra ropa.
+
+imagen-3. Úsala para pelo muy largo en picos, personaje alto, manos oscuras
+que no se pegan a la ropa oscura, y una cara agresiva: boca con dientes
+planos, no una sonrisa amable. También si un brazo es un objeto. El objeto de
+la imagen no se copia. Si la ficha no pide reemplazar el brazo, esta
+referencia puede meterte un objeto en el brazo: entonces no la adjuntes, o el
+prompt dice que las dos manos siguen siendo manos.
+
+imagen-4. Úsala cuando la cara salga sosa, para ver expresión con carácter, y
+cuando el zapato se funda con el pantalón. Manos oscuras con dedos, no
+mitones. Los detalles del pelo van acoplados al mechón, no flotando. No copies
+la expresión concreta si la ficha pidió otra emoción: mira cómo está
+construida la cara, no cuál es.
+
+imagen-5. Cuerpo bajo, manos blancas y puntiagudas, piernas que son triángulos
+hacia un lado, una mano que es un objeto. Solo si la ficha pide ese cuerpo o
+esa sustitución. En un personaje alto lanky esta imagen estropea las piernas:
+no la adjuntes "por si acaso".
+
+imagen-6. Pelo en más de un tono, un zapato distinto del bloque básico, manos
+cubiertas, cuerpo femenino. El tono exacto lo pone la ficha, no esta foto. Si
+la ficha pide mitad blanco y mitad oscuro, esta imagen ayuda a la idea de dos
+masas, y el prompt fija el corte recto y los dos fills.
+
+imagen-7. Varias lecciones, no las mezcles todas si no hacen falta. Sombras
+planas en pelo, cara y ropa. Cómo agarrar papeles o una carpeta: se ve el
+rectángulo y los dedos en el borde. Manos de tamaño chico: en la foto el negro
+casi no aparece porque la manga es larga. Si la ficha dice "manos chiquitas",
+achica la mano. No deduzcas que tienen que ser negras por esta imagen, ni que
+tienen que ser claras. También: una prenda de color real, una corbata legible,
+cuernos de distinto tamaño, una marca pintada en el pelo (no una etiqueta al
+lado), un monóculo en un solo ojo con su cordón corto. No copies los cuernos
+si la ficha no los pide.
+
+imagen-8. Cara tranquila o cariñosa. Sonrojo en rayitas grises, no en rojo.
+Sirve para medias de color, un detalle de color en la ropa, plumas en el pelo,
+una lupa, un overol, una cola pequeña. No la uses para un profesor amenazante
+ni para una sonrisa burlona: empuja la boca hacia una sonrisa paciente de "te
+ayudo". Eso ya pasó y el usuario lo marcó.
+
+imagen-9. Pelo largo, burla, un adorno con forma de oreja del color contrario
+al pelo, una nota pintada en el pelo, manos más largas, una mano que es un
+lápiz, un moño al final del pelo. El adorno de color contrario y la mano-lápiz
+solo si la ficha los pide. Si la ficha pide orejas del mismo color que el pelo
+y tú adjuntas esta imagen, las orejas salen del color contrario. No la
+adjuntes en ese caso.
+
+imagen-10. Coletas con moños, pelo en picos, coronita pequeña, orejas del
+mismo color que el pelo, los dos ojos visibles, falda, botas. Úsala para esa
+combinación. Si la ficha pide los dos ojos visibles, el prompt lo repite: both
+eyes visible, bangs do not cover either eye. Si no, un mechón tapa un ojo
+aunque no lo hayas pedido.
+
+Regla de no contradecir la ficha. imagen-5 contra un cuerpo alto, imagen-8
+contra una cara de amenaza, imagen-9 contra orejas del color del pelo. Esas
+tres combinaciones ya filtraron rasgos que nadie pidió. Elige la imagen por la
+parte que estás dudando, no por el número más bajo.

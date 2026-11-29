@@ -1,0 +1,7 @@
+Esta carpeta quedó como LEGACY (skill modular ~v3.1).
+
+El sistema actual es el Cerebro Maestro en:
+  ../11-cm/activo/
+
+No editar aquí para producción. Si hace falta algo de modes/qa viejos,
+copiarlo al CM o a 02-revisiones, no seguir hinchando esta carpeta.

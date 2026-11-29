@@ -1,0 +1,14 @@
+TÍTULO: Referencias visuales — usar según fortalezas
+
+Usa las referencias SOLO para el estilo de dibujo y para la fortaleza indicada. Nunca copies personajes, ropa ni rasgos de identidad. Si una referencia contradice las reglas (cuello, negro puro), gana la regla.
+
+imagen-1: complexión femenina, forma de zapatos.
+imagen-2: complexión masculina, uniforme y corbata, separar objetos del mismo color con líneas, pelo algo largo en masculino.
+imagen-3: pelos muy largos, personajes altos, manos oscuras, pelo oscuro sin mezclarse, expresiones agresivas, reemplazo de parte del cuerpo.
+imagen-4: expresiones, detalles en el pelo y cómo acoplarlos, manos oscuras, zapatos que no se mezclen con la ropa.
+imagen-5: cuerpos más chicos, manos puntiagudas blancas, piernas triángulo, mano reemplazada por objeto.
+imagen-6: tonos de pelo distintos, otros tipos de zapatos, manos tapadas.
+imagen-7: sombras en pelo/cara/manos/ropa, sostener papeles o carpetas, manos de TAMAÑO chiquito (el negro de sus manos no se ve en la ref: tiene mangas largas), ropa con color real, corbata legible, cuernos asimétricos, papelito con símbolo PEGADO al pelo, monóculo.
+imagen-8: expresión tranquila y amorosa, sonrojo gris, detalles coloreados (medias, plumas), lupa, overol, cola chiquita.
+imagen-9: pelo largo, expresión burlona, detalle tipo orejas del color CONTRARIO al pelo, calificación pintada DIRECTO sobre el pelo (profundidad, no sticker), manos largas, mano reemplazada por lápiz, moño al final del pelo.
+imagen-10: coletas con moños, pelo puntiagudo, coronita, orejas del MISMO color del pelo, 2 ojos visibles, falda, botas.

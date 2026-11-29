@@ -1,0 +1,33 @@
+MODO CREAR
+Rol: estudiante
+Pelo y cabeza: cabeza redonda tipo papa, silueta simple; pelo negro del
+  tono oscuro (#2f3952, nunca #000000), estilo Goku — mechones puntiagudos
+  hacia arriba y atrás, desordenado, volumen alto; sin orejas de animal;
+  el pelo no baja de la nuca/hombros altos
+Marca en el pelo: "404" pintado plano en rojo sobre el pelo, siguiendo
+  el mechón, no como clip; solo el número
+Cara: actitud tranquila; ojos entrecerrados y alargados, mirada calmada
+  con un dejo burlón suave; boca en mueca/sonrisa lateral chica (no
+  abierta agresiva); cejas bajas y suaves a juego con esa cara; sin
+  símbolos dentro del ojo
+Ropa: uniforme escolar — camisa de un solo fill claro/gris muy claro;
+  chaleco o sweater de un solo fill teal/cian plano encima; pantalón del
+  tono oscuro; sin logos, insignias ni badges. Silueta camisa + chaleco
+  + pantalón (no copiar identidad de ningún personaje)
+Manos y objetos: hands like imagen-4, del tono oscuro; sostiene con las
+  dos manos (o una) una consola portátil tipo Nintendo Switch 2 — cuerpo
+  rectangular flat gris, dos grips laterales, pantalla flat gris más
+  clara; sin logos de marca; ningún otro objeto
+Zapatos: high-tops chunky tipo Jordan 4 Black Cat — silueta gruesa de
+  un solo fill #2f3952, sin logos de marca ni detalles de dos tonos
+Complexión: delgada, lanky
+Pose: tres cuartos, de pie, relajada / tranquila
+Tono oscuro principal: #2f3952
+Micro-detalles de color permitidos: (1) rojo de "404"; (2) teal/cian del
+  chaleco
+Texto permitido: solo "404"
+Sombra en prendas: una mancha
+Detalles de vida: sí
+
+Referencias a adjuntar (estilo): imagen-2 (complexión / separar fills),
+imagen-4 (manos y cara), imagen-1 (zapatos si hace falta forma).

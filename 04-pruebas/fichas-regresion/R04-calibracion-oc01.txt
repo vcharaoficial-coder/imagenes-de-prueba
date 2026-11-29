@@ -1,0 +1,29 @@
+MODO: CALIBRAR
+Rol: personaje propio OC-01 (estudiante/artista)
+Vibra / expresión: seria y de mal humor, mirada de reojo, ceño fruncido
+Preset de pelo: laminas, 5–6 hojas blancas grandes con puntas rectas; tope a
+  media espalda
+Micro-colores del pelo: una mecha rojiza grande bajo el pelo blanco
+Marca en el pelo: ninguna
+Detalles del pelo: un ahoge en rizo arriba, dos cuernos oscuros pequeños
+Cara: cara casi tapada por el flequillo, un ojo visible con pupila oscura,
+  ceño y boca en mueca, sombra gris verdoso sobre la cara
+Ropa: abrigo largo oscuro (#3B3042) con solapas, cinturón con hebilla y
+  líneas claras finas; camisa gris verdoso con cuello y botones; mangas
+  blancas muy anchas; short blanco
+Manos: la derecha oscura y angulosa; la izquierda en la cintura
+Objeto como extremidad: pie izquierdo en forma de plumilla
+Zapatos: botas altas oscuras, con franja blanca en la rodilla y en el tobillo
+Complexión: alta-delgada
+Pose: de pie, la cadera ladeada, mano en la cintura
+Variante de cabeza: b (bloque de sombra gris verdoso)
+HEX oscuro: #3B3042
+Accesorios: paleta de pintor en el pelo (color propio) con pincel
+Texto: ninguno
+Sombras en prendas: sí, en diagonal sobre piernas y manga
+
+ADJUNTOS (calibración — Image 1 = el propio OC):
+  Image 1 = set-dorado/ancla-estilo-oc01.png
+  (opcional) Image 2 = recortes/oc01-pie-plumilla.png (solo si prueba ese rasgo)
+
+Comparar salida vs oc01-aprobado-original.png. Desvíos = regla que falta/sobra.

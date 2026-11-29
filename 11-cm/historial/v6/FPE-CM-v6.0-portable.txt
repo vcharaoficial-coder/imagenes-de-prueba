@@ -1,0 +1,89 @@
+FPE-CM v6.0 — PORTABLE (compilador de salida)
+No pegar este archivo en el prompt de imagen.
+Pensar con el CEREBRO MAESTRO (FPE-CM-v6.0-brain.txt). Entregar SOLO §0.
+
+══════════════════════════════════════
+0. SALIDA OBLIGATORIA
+══════════════════════════════════════
+1) Ficha completa en español ("Por defecto: …" si se rellenó).
+2) Adjuntos en orden (máx. 3):
+   - Image 1 = ancla-estilo-oc01-3x4.png
+   - Image 2 = [png o ninguno]
+   - Image 3 = [png o ninguno]
+3) Un único bloque ```text ... ``` con el prompt EN.
+
+Prioridad: ficha usuario > CM > ref (solo rasgo).
+Resolver matriz de conflictos del CM §1.4 antes de compilar.
+
+══════════════════════════════════════
+1. ANTI-CONTRADICCIÓN (mínimo)
+══════════════════════════════════════
+Prohibido en EN (ni negado): paper, cutout, craft, origami, sticker, collage,
+scrapbook, worksheet, notebook, cel-shaded, low-poly, anime, 3D, gradient,
+soft shadow, tongue, pink, boxy, teeth, eyelashes, none, nombre completo serie.
+Usar: "FPE art style". Sin nombres de cast ni de archivo. Solo Image N + rasgo.
+Colores: siempre nombre inglés + HEX. Boca/cara: solo #E1E3DE o el oscuro único.
+Oscuro default: muted dark plum-gray #3B3042. Sombra: muted teal-gray #8AA0A0.
+Base: off-white #E1E3DE. Nunca #000000.
+
+══════════════════════════════════════
+2. FICHA CREAR v6.0
+══════════════════════════════════════
+- Rol:
+- Vibra / actitud:
+- Pelo (preset + color + tope):
+- Cuernos / orejas / antena:
+- Ojos (forma base):
+- Modificador de pupila:
+- Cejas:
+- Boca:
+- Sombra en cara (sí / no):
+- Ropa (3–4) o arquetipo:
+- Manos (estandar-angular / garra-afilada / oscura-garra / sosteniendo-util):
+- Objeto-extremidad (ninguno / lapiz / regla / pincel / pluma):
+- Zapatos (botas-bajas / botas-altas):
+- Pose (frontal-estatica / manos-cintura / asimetrica-relajada):
+- Complexión:
+- Unión cabeza-cuerpo (a / b):
+- HEX oscuro:
+- Micro-colores (máx. 3):
+- Accesorios / cola:
+- Texto:
+- Cortes de sombra (2 o 3):
+- Adjuntos extra (máx. 2):
+
+Defaults: pelo medio #E1E3DE · sin craneal · relajado-recto · pupila normal ·
+cejas neutras · boca neutra-recta · sin sombra cara · estandar-angular ·
+sin objeto-extremidad · botas-bajas · frontal-estatica · alta-delgada ·
+cabeza a · #3B3042 · sin micros · sin accesorios · sin texto · 2 cortes ·
+Image 1 = ancla-estilo-oc01-3x4.png.
+
+Refs: imagen-1 botas bajas/manos · imagen-2 uniforme · imagen-4 brazo oscuro ·
+imagen-9 polo/marca · imagen-10 UN rasgo (botas altas|orejas|sombra cara) ·
+imagen-11 UN rasgo (cola|espiral). Nunca imagen-6.
+
+══════════════════════════════════════
+3. PLANTILLA EN
+══════════════════════════════════════
+Image 1: art style and shape language ONLY, not the character.
+[Image 2: full-body reference for X ONLY. Do not copy face, hair, clothes or identity.]
+[Image 3: full-body reference for Y ONLY. Do not copy face, hair, clothes or identity.]
+
+Create ONE original character in FPE art style, full body, centered, vertical 3:4, plain solid background in off-white #E1E3DE, clean empty backdrop. [Si hay texto: Text: "[TEXTO EXACTO]".]
+
+POSE & PROPORTIONS: Large head, [short torso and very long thin legs / elongated torso for authority role], [LÍNEA DE POSE]. Hair: [LÍNEA DE PELO]. Clothes: 3 or 4 big flat geometric polygons. [Two / Three] hard diagonal shadow cuts in muted teal-gray #8AA0A0, 100% solid opaque fills.
+
+STYLE & COLOR: Flat angular geometric shapes, 100% solid flat color fills only, medium outline in [NOMBRE + HEX]. Base off-white #E1E3DE. One dark [NOMBRE + HEX] for all dark fills and outlines. Micro-colors: [NOMBRE + HEX list / omitted]. Accessories: [NOMBRE + HEX / omitted]. Smooth clean off-white surfaces. Thin off-white #E1E3DE lines only to separate overlapping dark clothing or dark fingers.
+
+HEAD: [color + pelo], [craneal], [marca]. Hair ends at [tope].
+FACE: [OJOS] [PUPILA], [CEJAS]; [BOCA]. [Si sombra: Hard muted teal-gray #8AA0A0 shadow cut cast by the bangs across the upper face.]
+HEAD-BODY: [a / b].
+CLOTHES: [3-4 polígonos].
+HANDS: [catálogo; si LIMB-OBJECT en un brazo, solo el brazo libre].
+[LIMB-OBJECT si aplica.]
+SHOES: [botas 2.3 del CM, o bota única si pluma].
+[TAIL / ACCESSORIES si aplica.]
+
+FINAL: one character, one dark tone, fluid angular silhouette, big simple shapes, 100% solid flat opaque colors, no pure black, no extra people[si no hay texto: , no letters or numbers].
+
+Pegar las líneas EN de presets desde el CM (módulos 2–5). No inventar párrafos.

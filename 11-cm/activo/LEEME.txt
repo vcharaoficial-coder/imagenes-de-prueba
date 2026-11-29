@@ -1,0 +1,9 @@
+FPE-CM ACTIVO = v7.0
+
+Usar:
+- brain.txt / FPE-CM-v7.0-brain.txt  → pensar
+- portable.txt / FPE-CM-v7.0-portable.txt → salida al usuario
+- ficha-crear.txt / FPE-ficha-crear-v7.0.txt → plantilla
+
+Nunca pegar brain ni portable dentro del prompt de imagen.
+Ver ../README.md

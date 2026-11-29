@@ -1,0 +1,105 @@
+MODO: CREAR
+
+ROL: estudiante del grupo de bullys, 19 años. Tiene que poder
+  pararse al lado de Abbie / Oliver / Zip y leerse del mismo mundo —
+  no un OC moderno. Sin bata, sin blazer, sin credenciales, sin aire
+  de staff.
+
+POR QUÉ ESTA FICHA (anti-raro + anti-hiperdetalle):
+  - Casi monocromo: la ropa NO va de color vivo.
+  - Cara geométrica simple (doodle), no smirk anime.
+  - Uniforme escolar angular (camisa + shorts), no hoodie soft.
+  - "404" pintado en el pelo como nota/sello, no clip digital.
+  - Lápiz plano tipo doodle en la mano, no prop realista.
+  - Limbs más stick / lanky extremos como el cast.
+  - SIMPLICIDAD: pocas masas grandes. Pelo = 3–6 puntas/masas grandes,
+    CERO pelitos sueltos. Casi sin líneas internas (sin bolsillos
+    dibujados, sin costuras, sin pliegues). Si el motor detalla de más,
+    está mal aunque el brief esté “completo”.
+
+PELO Y TOPE DE LARGO: construcción de pelo masculino desordenado /
+  puntiagudo igual que imagen-2 (solo el pelo) PERO más simple: 3 a 6
+  masas/puntas GRANDES, no una corona de muchos picos. Fill #2f3952.
+  Tope: llega a los hombros y no pasa de ahí; no cubre el cuello de la
+  camisa. Flequillo tapa el ojo izquierdo del personaje. Sin pelitos
+  sueltos fuera del contorno. Sin orejas de animal. Sin ahoges cute.
+
+MARCA EN EL PELO: "404" pintado PLANO directamente sobre el mechón
+  del flequillo izquierdo (como una nota o sello en el pelo, igual
+  lógica que las marcas de imagen-9 / imagen-11: pintado, no clip, no
+  pantallita, no diadema). Solo el número. Un solo fill rojo apagado
+  #C45C5C. Sin degradado. Sin borde de sticker.
+
+CARA (3 rasgos) — geométrica FPE, no OC suave:
+  1) un solo ojo visible: una ranura / línea alargada simple con
+     pupila-punto chica (como ojo doodle, no ojo anime redondo);
+  2) boca: forma simple — mueca lateral corta o triángulo/rectángulo
+     chico semiabierto (máx. 2 dientes planos rectos, no grin suave);
+  3) cejas: 1 o 2 trazos cortos angulares.
+  Cara blanca/off-white plana. Sin blush rosado. Sin sombreado suave
+  de mejilla. Sin citar Zip en el prompt final; si se adjunta
+  imagen-11, SOLO como guía de simplicidad de ojos/boca, no identidad.
+
+ROPA (vocabulario estudiante FPE, casi monocromo):
+  - Camisa escolar de manga corta, fill off-white, cuello simple;
+    un poco floja / desalineada de bully. Sin logos, sin rombo, sin
+    hoodie, sin cian, sin verde de prenda.
+  - Chaleco o sweater vest abierto / V corto del tono oscuro #2f3952
+    encima de la camisa (silueta tipo uniforme escolar imagen-2:
+    solo la idea camisa+vest, no copiar a Abbie).
+  - Corbata chica torcida del tono oscuro (opcional pero ayuda a
+    “escuela”; floja, no de profe).
+  - Shorts claros / gris muy claro (off-white o gris plano); SIN
+    bolsillos dibujados, SIN costuras, SIN pespuntes; terminan arriba
+    de la rodilla; piernas visibles off-white.
+  - Todo angular, fills planos, casi CERO líneas internas. Camisa +
+    vest + corbata se leen como bloques, no como sastrería. NADA de
+    textura de tela.
+
+MANOS Y OBJETOS:
+  - Brazos largos stick/lanky en off-white (estudiante; NO brazos
+    oscuros de profesor). Manos grandes angulares, dedos cortos
+    separados, pulgar visible; sin guantes.
+  - Mano derecha: lápiz MUY simple y plano (silueta doodle: cuerpo
+    rectangular largo en un solo fill gris medio o #2f3952, punta
+    triangular off-white/gris claro; sin marca, sin goma detallada).
+    Lo sostiene como un estudiante, punta hacia arriba o en diagonal.
+  - Mano izquierda: abierta vacía o en la cadera. Ningún otro objeto.
+
+ZAPATOS: bloque simple #2f3952, igual lógica que imagen-1 (silueta
+  sólida, sin cordones ni paneles). Shorts no los tapan.
+
+COMPLEXIÓN: masculina, delgada y alargada EXTREMA de estudiante FPE
+  (cabeza un poco oversized, torso corto, piernas largas finas,
+  hombros estrechos). Igual que imagen-2 solo en complexión lanky —
+  no copiar cara ni ropa de Abbie.
+
+POSE: tres cuartos, un poco torcido / weight on one leg, actitud de
+  bully de pasillo (smug geométrico, no fashion pose). Cabeza
+  ligeramente ladeada.
+
+HEX OSCURO: #2f3952
+
+MICRO-COLORES (1 de 3): solo el rojo apagado #C45C5C del "404".
+  Ropa y cuerpo en off-white / grises / #2f3952. Nunca colorear el
+  torso entero con un color vivo.
+
+TEXTO: solo "404" en el pelo. Nada escrito en la ropa.
+
+SOMBRA EN PRENDAS: una mancha dura sutil en un costado del vest o de
+  la camisa. Shorts sin mancha. Sombras de cuerpo: manchas planas
+  gris azulado, borde duro.
+
+DETALLES DE VIDA: máx. 2: un mechón suelto angular + máscara de
+  sombra facial plana (gris), sin blush de color.
+
+REFERENCIAS A ADJUNTAR (estilo / construcción, no identidad):
+  imagen-2 (pelo + complexión + idea de uniforme escolar camisa/vest/
+    shorts — NO copiar a Abbie)
+  imagen-1 (zapatos)
+  imagen-9 (cómo se pinta una marca/nota EN el pelo; solo eso)
+  imagen-11 (simplicidad de cara doodle; solo ojos/boca como
+    construcción, NO copiar a Zip)
+  Opcional si hace falta más “mundo”: 15.webp o 21.webp de la misma
+  carpeta (construcción angular / shorts de estudiante) — preguntar
+  antes si no están descritas en la tabla.

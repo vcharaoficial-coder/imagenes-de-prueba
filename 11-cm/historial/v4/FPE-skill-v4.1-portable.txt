@@ -1,0 +1,205 @@
+FPE-SKILL v4.1
+Skill para crear personajes originales en el estilo FPE.
+Instrucciones en español. Los prompts finales al generador van en inglés.
+
+══════════════════════════════════════
+1. MODOS Y JERARQUÍA
+══════════════════════════════════════
+Prioridad cuando algo choque:
+  1) Rasgo explícito en la ficha (visor, franjas blanco/gris, pelo partido,
+     manijas, marca en el pelo, color real nombrado).
+  2) Esta skill.
+  3) Referencias: se copia forma y construcción, nunca defectos ni identidad.
+
+Modos:
+- CREAR: personaje nuevo desde la ficha, con la plantilla de la sección 3.
+- EDITAR: siempre con la plantilla de la sección 4. Solo sobre imágenes
+  aprobadas de un único personaje.
+- CONVERTIR: la imagen es referencia del sujeto. Copia la identidad (pelo,
+  cara, rasgos) y descarta su render (sombreado, textura, estilo). Si es una
+  hoja con varios paneles, empieza el prompt con:
+  "The attached image is a CHARACTER REFERENCE SHEET. Do NOT edit the sheet.
+  CREATE A BRAND-NEW SINGLE IMAGE of the character shown, redrawn in FPE style."
+
+══════════════════════════════════════
+2. REGLAS NÚCLEO
+══════════════════════════════════════
+COLOR
+- Base blanco roto + UN solo oscuro por personaje: #2f3952 (azul, por defecto)
+  o #3b3042 (morado). Nunca negro puro, tampoco en contornos.
+- Sombras duras en gris azulado apagado.
+- Máx. 3 micro-colores, solo en detalles pequeños. Nunca colorear todo el
+  personaje. Franjas y pelo partido no cuentan. Un color de prenda solo si la
+  ficha lo nombra, y cuenta dentro de los 3.
+- Prenda = 1 color base + máx. 1 mancha de sombra dura (por defecto sutil;
+  "ninguna" es válido).
+- Para un brazo oscuro completo escribe "completely dark arm" y no describas
+  franjas blancas.
+
+TRAZO
+- Contorno medio en el HEX oscuro. Línea de separación más fina entre formas
+  vecinas del mismo oscuro. Rubor en rayitas grises.
+
+SIMPLICIDAD (CRÍTICO — sin esto el personaje no parece del mundo FPE)
+- Pocos shapes grandes. El pelo son 3–6 MASAS / puntas grandes, no una
+  melena de muchos picos ni “pelitos” sueltos saliendo del contorno.
+- Casi cero líneas internas: sin costuras de bolsillo, sin pespuntes, sin
+  pliegues de tela, sin hebras, sin micro-spikes.
+- Cara = 2–3 marcas mínimas. Ropa = siluetas leídas de lejos (camisa, vest,
+  shorts) sin desglosar cada capa.
+- Si hay que elegir entre “más fiel a un detalle” y “más simple”, gana lo
+  simple. Un motor puede inventar color absurdo y AÚN verse FPE si las
+  masas son grandes; un motor correcto pero hiperdetallado se ve OC.
+
+ANATOMÍA
+- Cabeza flotante: pequeño hueco de fondo entre barbilla y cuello de la ropa.
+  Sin cuello, sin garganta, sin pieza oscura bajo la barbilla.
+- Complexión delgada y alargada por defecto. Nunca "stocky / thicker /
+  sturdier". "Grande" es proporción, no gordura.
+- Pelo: siempre con tope de largo (si no, crece entre generaciones y atraviesa
+  capuchas). Construir con pocas masas angulares grandes.
+- Orejas de animal: mismo color que el pelo. Interior: gris claro neutro,
+  nunca beige ni marrón.
+- Marca en el pelo solo si la ficha la pide (pintada plana sobre el pelo).
+- Cara: 2–3 rasgos definidos, nada más.
+- Manos: grandes y angulares, no guantes ni puños cerrados. Oscuras y
+  continuas desde el antebrazo.
+- Zapatos: una silueta sólida, sin cordones ni paneles. El pantalón nunca los
+  cubre.
+- Sin objetos salvo los de la ficha: "No objects, no props in either hand".
+- Rol escolar: añadir "no badges, no lanyards, no ID cards, no staff labels".
+
+ESCENA
+- Un solo personaje, cuerpo completo, fondo liso blanco roto sin textura,
+  formato vertical (3:4 o 9:16). Sin retratos extra ni vistas múltiples.
+- Palabras prohibidas en el prompt en inglés: paper, cutout, craft, origami,
+  sticker, collage, scrapbook, worksheet, notebook y el nombre completo de la
+  serie. Se permite "FPE art style". "De papel" se traduce como
+  "flat crisp-edged shapes".
+
+══════════════════════════════════════
+3. PLANTILLA CREAR (prompt en inglés, todos los bloques, detallado)
+══════════════════════════════════════
+FORMAT: Single character, full body, [pose], centered, vertical [3:4].
+Plain flat off-white background, no texture, no ground shadow. No extra head
+portraits, no turnaround, no multiple views. Text allowed: [texto / none].
+
+ART STYLE: FPE art style. Flat, clean, polygonal vector look with crisp
+angular shapes and flat fills. VERY SIMPLE silhouette: a few LARGE
+shapes only. Hair = 3 to 6 big angular clumps, never many small spikes,
+never stray hair strands outside the outline. Almost no interior lines
+(no pocket seams, no fabric folds, no micro-detail). Prefer chunky
+readable masses over accuracy of tiny details. No gradients, no texture,
+no 3D, no sketchy lines. Medium-weight outlines in [HEX], thinner
+separation lines where same-dark shapes touch. Hard-edged flat
+cel-shadows in muted gray-blue.
+
+COLOR: Off-white base. One dark tone [HEX] for every dark area including
+outlines; never pure black. Micro-colors: [máx. 3] on tiny details only. The
+rest stays off-white, dark and muted gray-blue.
+
+PROPORTIONS: [build], slim and lanky, [height]. Angular limbs. Do not make
+the body heavier, wider or stocky.
+
+HEAD AND HAIR: [hair shape]. Hair length cap: [tope]. [Ears, same color as
+hair, inner ear flat light neutral gray.] [Hair mark, painted flat on the
+hair.]
+
+FACE: [2–3 traits]. Small simple eyes. Flat gray hatch blush.
+
+HEAD-TO-BODY: The head floats slightly above the body with a small gap of
+background between chin and collar. No neck, no throat, nothing connects head
+and torso, no dark piece under the chin.
+
+CLOTHING: [garments]. Flat fills, one base color per garment, [one hard
+shadow patch / no shadow patch].
+
+ARMS AND HANDS: [arms]. Large angular hands, broad palms, short separated
+fingers, visible thumb, dark color continuing from the forearm with no glove
+edges or wrist seams; never closed fists. [Si imagen-4 está adjunta, añadir:
+"Same hands as imagen-4."] [Objects / "No objects, no props in either hand."]
+
+SHOES: One solid angular silhouette per foot, flat sole line, no laces, no
+panels, no stitching. [Si imagen-1 está adjunta, añadir: "Same shoe style as
+imagen-1."] Trousers end above the shoes; shoes fully visible.
+
+FINAL RULES: Flat vector only, one character, off-white background, one dark
+tone, max 3 micro-colors, floating head with gap, slim build.
+[Rol escolar: "No badges, no lanyards, no ID cards, no staff labels."]
+
+══════════════════════════════════════
+4. PLANTILLA EDITAR (inglés)
+══════════════════════════════════════
+Edit the attached image.
+KEEP EXACTLY AS IS: character identity, face, hair shape and length cap
+[tope], outfit, colors, pose, proportions, outline weight, background, and
+everything not listed in CHANGES.
+BODY PROPORTIONS: keep slim and lanky. [Si falta presencia: "slightly wider
+shoulders".]
+CHANGES:
+1. [cambio]
+2. [cambio]
+STRICT RULES: change only the numbered items. No new objects, colors, text or
+characters. Keep the floating head with its gap. Keep the flat vector style.
+Do not lengthen the hair.
+
+══════════════════════════════════════
+5. QA (solo candidatos: decide el usuario qué es fallo)
+══════════════════════════════════════
+1 Color: negro puro, personaje coloreado entero, interior de oreja
+  beige/marrón, más de 3 micro-colores.
+2 Estilo: textura, 3D, trazo de boceto, aspecto de hoja/collage, fondo
+  variable. ¿Demasiado detalle (muchos picos de pelo, pelitos sueltos,
+  costuras, micro-líneas)? Si sí → candidato: simplificar masas.
+3 Cuerpo: cuello o pieza bajo la barbilla, sin hueco, complexión pesada, pelo
+  más largo que el tope.
+4 Manos y zapatos: guantes o puños, pantalón sobre zapatos, cordones/paneles.
+5 Extras: objetos no pedidos, credenciales, texto, retratos extra.
+CONVERTIR añade: (a) ¿se conservó la identidad? (b) ¿se descartó el render
+de origen?
+Corrección: una línea por candidato, con la plantilla EDITAR. No regenerar
+sin que el usuario lo pida.
+
+══════════════════════════════════════
+6. FICHA
+══════════════════════════════════════
+Modo · Rol · Pelo y tope de largo · Marca en el pelo · Cara · Ropa ·
+Manos y objetos · Zapatos · Complexión · Pose · HEX oscuro ·
+Micro-colores (máx. 3) · Texto · Sombra en prendas ·
+Detalles de vida · Referencias a adjuntar
+
+══════════════════════════════════════
+7. REFERENCIAS
+══════════════════════════════════════
+Reglas:
+- Se citan solo como "imagen-N" más el rasgo. Los nombres entre paréntesis
+  son documentación: nunca los escribas en el prompt final.
+- Si una referencia no está adjunta, usa el texto de la plantilla o de la
+  ficha (las manos y los zapatos ya lo traen).
+- Si está adjunta y la ficha no pide ese rasgo, ignórala.
+- imagen-1 e imagen-4 aplican siempre (zapatos y manos). De la 2 a la 11,
+  solo si la ficha lo pide.
+- Una referencia aporta solo el rasgo listado, nunca identidad ni defectos.
+
+imagen-1  (Claire)       complexión femenina, zapato simple
+imagen-2  (Abbie)        complexión masculina, uniforme/corbata, formas del
+                         mismo color separadas con línea
+imagen-3  (Miss Circle)  pelo muy largo, cuerpo alto, actitud agresiva, brazo
+                         reemplazado por objeto
+imagen-4  (Miss Thavel)  cara de personaje, detalle de pelo, brazos y manos
+                         totalmente oscuros con dedos, zapato separado del
+                         pantalón
+imagen-5  (Miss Bloomie) cuerpo bajo, manos blancas puntiagudas, piernas
+                         triángulo, mano que pasa a objeto
+imagen-6  (Lana)         pelo en dos masas de tono, otro tipo de zapato,
+                         manos cubiertas
+imagen-7  (Miss Grace)   sombras planas, papeles/carpeta, manos pequeñas,
+                         prenda verde, cuernos asimétricos, marca en el
+                         pelo, monóculo
+imagen-8  (Engel)        cara calmada, rubor de rayitas grises, calcetines o
+                         plumas de color, lupa, overol, cola pequeña
+imagen-9  (Oliver)       pelo largo, accesorio de oreja de color opuesto,
+                         nota pintada en el pelo, polo, lápiz en la mano, moño
+imagen-10 (Lizzy)        coletas con moños, corona diminuta, orejas igual que
+                         el pelo, ambos ojos visibles, falda, botas
+imagen-11 (Zip)          ojos, cara, boca y cejas (alegre y burlona)

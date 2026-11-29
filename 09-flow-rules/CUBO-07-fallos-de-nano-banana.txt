@@ -1,0 +1,88 @@
+TÍTULO: Cubo 7 — Fallos ya vistos en Nano Banana y la frase exacta que los frena
+
+Cada fallo de esta lista ya salió en una prueba de este proyecto. No lo trates
+como posibilidad. El prompt lleva la frase de freno aunque la ficha parezca
+clara. Las frases van en inglés, dentro del bloque que se indica.
+
+Pelo que crece y atraviesa la ropa. Pasó dos veces: un largo "hasta la
+cintura" llegó a las rodillas, y un pelo corto salió en melena por detrás de
+la capucha, cruzando la tela. Frase, en HEAD AND HAIR y otra vez en FINAL
+RULES: Hair ends at [lugar], never longer. If there is a hood, the hair stays
+inside the hood. Nothing passes through the hood, the shoulders, or any
+garment. En una edición, la misma frase va en KEEP EXACTLY AS IS. Si el cambio
+es precisamente esa melena, CHANGES dice: delete the long mane completely, no
+hair outside the hood, only the front spikes at the face opening remain.
+
+Prop inventado. Pasó un pointer o palo marrón en la mano que debía ir vacía.
+El marrón además era un color fuera del cupo. Frase, en ARMS AND HANDS y en
+FINAL RULES, cuando la ficha no lista objeto: No objects, no props, no
+pointer, no staff, no weapons in either hand. Cuando sí lista uno: Only the
+[objeto] in the [mano]. The other hand is empty. No second object.
+
+Gafete y la palabra STAFF. Pasó en un profesor con hoodie verde, línea
+amarilla, cuchillo rojo y 404 en el pelo. Nadie pidió credencial. El rol
+"profesor" o "alumno" dispara el gafete. Frase, en FINAL RULES, en todo rol de
+escuela: No text, no badges, no lanyards, no ID cards, no staff labels. The
+only text is [el de la ficha, o none] and the hair mark if one was requested.
+
+Crítica en prosa que empeora la siguiente imagen. La versión del 404 de antes
+del comentario estaba más limpia que la de después. El comentario libre hizo
+aparecer el STAFF y movió partes correctas. Proceso obligatorio en Nano
+Banana: no escribas "está mal el pelo, arréglalo". Escribe la plantilla de
+edición completa. KEEP lista cada pieza con su color. CHANGES tiene un punto,
+o dos si el usuario pidió los dos juntos. No regeneres el personaje desde cero
+para corregir un palo.
+
+Editar la hoja en vez del personaje. Pasó al decir "edit" sobre una hoja con
+varias vistas. Frase inicial obligatoria si hay paneles o paleta: The attached
+image is a CHARACTER REFERENCE SHEET. Do NOT edit the sheet. CREATE A
+BRAND-NEW SINGLE IMAGE of the character shown, one full-body figure, no
+panels, no labels, no palette.
+
+Demasiadas referencias, o la referencia equivocada. En Cursor, 10 imágenes
+hicieron fallar la generación dos veces, con dos fichas distintas. Tope ahí:
+5. Una referencia que contradice la ficha también hace daño con pocas
+imágenes: imagen-9 metió orejas del color contrario; imagen-8 metió una
+sonrisa amable en una cara que debía ser burlona; imagen-5 puede triangular
+las piernas de un cuerpo alto. Elige por la fortaleza. Si no tienes las
+imágenes cargadas, no finjas la lista.
+
+Manos que cambian. Salieron blancas cuando se pidieron oscuras, oscuras cuando
+se pidieron claras, en garra, o el objeto saltó a la otra mano, o un brazo
+pasó de largo la rodilla. Frase: Both hands are [off-white o #2f3952], large
+or small as asked, broad palms, short angular fingers, visible thumb, color
+continuous from the wrist or mid-forearm to the fingertips, no glove seam. The
+[objeto] stays in the [left or right] hand. The other arm is the same length
+as the first, not elongated.
+
+HEX que se ve negro puro. Repite el código en ART STYLE, en COLOR y en cada
+prenda oscura. Añade: Pure black #000000 is never used. Dark areas are [HEX]
+only.
+
+Boca amable por defecto. Aunque pidas burla, una cara redonda con rubor sale
+como sonrisa de ayuda. Frase en FACE: crooked smirk, one corner clearly up,
+one eye a narrow line, the other round, not a gentle helpful smile. No
+adjuntes imagen-8 en ese pedido.
+
+Marca que se vuelve clip o etiqueta. El π y el 404 tienen que ir en el pelo.
+Frase: The only hair mark is [símbolo], painted flat on the hair surface,
+following the clump, not a clip, not a floating label. If it crosses a light
+area and a dark area, the part on dark hair is off-white and the part on light
+hair is [HEX].
+
+Sombra de ropa que se pasa. Una mancha plana por prenda es el default. Dos
+manchas, un degradado o una sombra en el suelo no. Frase en ART STYLE: at most
+one hard-edged flat shadow patch per garment, no gradient, no cast shadow on
+the ground.
+
+Rubor rojo no pedido. Si la ficha dice rayitas grises, escribe gray diagonal
+hatch lines, not red. El rojo cuenta como micro-color y suele no estar en la
+lista.
+
+Ojo tapado sin pedido. Si la ficha dice los dos ojos visibles o desparejos
+pero ambos presentes, escribe: both eyes visible, bangs do not cover either
+eye.
+
+Después de marcar candidatos, paras. No lances la corrección hasta que el
+usuario diga que ese punto sí está mal. Varios de estos "fallos" él ya los ha
+dado por buenos en otras imágenes. El checklist propone. No insiste.

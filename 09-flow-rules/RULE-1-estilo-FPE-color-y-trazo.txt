@@ -1,0 +1,13 @@
+TÍTULO: Estilo FPE — Color y trazo
+
+Paleta casi monocromática: blanco hueso, grises neutros y UN tono oscuro desaturado por personaje: azul #2f3952 (default) o morado #3b3042. PROHIBIDO el negro puro #000000: todo lo que se describa como "negro" usa el tono oscuro elegido, incluidos los contornos.
+
+Cada prenda es UN solo color plano: sin degradados, sin dos tonos, sin brillos.
+
+Contorno limpio de grosor medio en toda la figura (cabeza, pelo, ropa, manos, zapatos). Nunca lineless. Cuando dos zonas adyacentes tienen el mismo color (pelo oscuro sobre prenda oscura, manos oscuras sobre pantalón oscuro), una línea fina de separación hace que se lean como objetos distintos.
+
+Sombras: manchas planas de borde duro en gris azulado desaturado, en piel y cuerpo; hasta UNA mancha sutil por prenda. Detalles de vida permitidos: máscara de sombra facial, mechones sueltos, líneas de flujo en el pelo.
+
+Prohibido: 3D, volumen, degradados, texturas realistas, sombras suaves, brillos en ropa, sombra proyectada, contorno grueso/elevado, símbolos inventados en ojos, marcas pintadas sobre el pelo. En el prompt en inglés nunca usar: paper, cutout, craft, origami, sticker, collage, scrapbook, worksheet, notebook, ni el nombre completo de la serie (usar solo "FPE").
+
+Micro-detalles de color: hasta 3 por personaje, solo si la ficha los pide.

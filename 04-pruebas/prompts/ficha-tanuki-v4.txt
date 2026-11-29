@@ -1,0 +1,30 @@
+MODO CREAR
+Rol: estudiante del grupo de bullys
+Pelo y cabeza: pelo despeinado y puntiagudo del tono oscuro, termina a la
+  altura de la mandíbula y no pasa de ahí; flequillo tapa el ojo izquierdo;
+  orejas de tanuki planas y triangulares, exterior del mismo color que el
+  pelo, interior un gris más claro y plano para que se lea como la parte
+  de adentro
+Marca en el pelo: un "π" en blanco hueso pintado sobre el flequillo,
+  siguiendo el mechón, no como clip
+Cara: sonrisa torcida y amenazante, una esquina arriba y un diente plano
+  visible, no una sonrisa amable; el ojo visible con pupila del tono
+  oscuro y un brillo celeste chiquito; ceja caída hacia el centro
+Ropa: hoodie de un solo gris plano, capucha caída sobre la espalda, sin
+  cordones ni cierre; bandana triangular del tono oscuro sobre el pecho,
+  sin envolver el cuello; pantalón del tono oscuro, termina arriba del
+  tobillo
+Manos y objetos: hands like imagen-4, del tono oscuro; la mano derecha
+  sostiene un cuchillo pequeño, hoja gris clara y mango del tono oscuro;
+  la mano izquierda en la cadera; ningún otro objeto
+Zapatos: shoes like imagen-1, del tono oscuro
+Complexión: delgada
+Pose: tres cuartos, relajada pero amenazante
+Tono oscuro principal: #2f3952
+Micro-detalles de color permitidos: solo el brillo celeste del ojo
+Texto permitido: solo "π"
+Sombra en prendas: una mancha
+Detalles de vida: sí
+
+Referencias a adjuntar (estilo): imagen-1 (zapatos), imagen-2 (complexión
+masculina / dos oscuros separados), imagen-4 (manos y expresión).

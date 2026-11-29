@@ -1,0 +1,20 @@
+FICHA FPE (MODO CREAR - v5.2)
+- Rol: 
+- Vibra / actitud: 
+- Pelo (preset: corto / medio / laminas / largo / salvaje / coletas + color claro/oscuro + tope): 
+- Cuernos / orejas / antena (ninguno / cuernos pequeños / cuernos grandes / orejas puntiagudas / orejas caídas / espiral): 
+- Ojos (relajado-recto / afilado-confiado / grande-expresivo / cansado-serio / felino / intenso-abierto) y expresión: 
+- Sombra en cara por flequillo (sí / no): 
+- Ropa (3–4 piezas planas): 
+- Manos (claras vacías / claras con objeto / un brazo oscuro): 
+- Objeto-extremidad (opcional: ninguno / lápiz / regla / pincel / pluma): 
+- Zapatos (botas bajas / botas altas): 
+- Complexión (default: alta-delgada): 
+- Pose (default: frontal quieta): 
+- Unión cabeza-cuerpo (a: hueco de fondo / b: bloque #8AA0A0): 
+- HEX oscuro (#3B3042 o #2F3952): 
+- Micro-colores HEX (máx. 3 — #A67B76 terracota / #738C96 azul / #8FA696 salvia / #9E4747 rojo / ninguno): 
+- Accesorios / cola (opcional): 
+- Texto (opcional / ninguno): 
+- Cortes de sombra (2 o 3): 
+- Adjuntos extra además de Image 1 (máx. 2 del catálogo .png): 

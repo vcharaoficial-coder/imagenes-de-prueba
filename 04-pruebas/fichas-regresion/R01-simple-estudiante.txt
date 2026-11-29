@@ -1,0 +1,21 @@
+MODO: CREAR
+ROL: estudiante
+VIBRA / EXPRESIÓN: tranquilo, burla suave, sonrisa mínima
+PRESET DE PELO: corto (3–5 masas), tope a la mandíbula, fill #E1E3DE
+MARCA EN EL PELO: ninguna
+CARA: (1) un ojo oval visible mirando de lado (2) línea curva sobre el ojo
+  tapado (3) sonrisa en u chica. Sin cejas ni nariz.
+ROPA: polo un solo fill #E1E3DE; corbatín rombo #3B3042; shorts #E1E3DE
+MANOS: claras; ambas en la cintura; vacías
+ZAPATOS: botas bajas #3B3042, silueta sólida
+PRESET DE COMPLEXIÓN: alta-delgada
+POSE: frontal relajada, manos en cintura, peso a un lado
+VARIANTE DE CABEZA: a) flotante
+HEX OSCURO: #3B3042
+MICRO-COLORES: ninguno
+TEXTO: ninguno
+SOMBRA EN PRENDAS: una mancha #8AA0A0
+DETALLES DE VIDA: no
+REFERENCIAS (máx 3, orden):
+  Image 1 = zapatos-claire-sin-gato.png (solo forma de zapato)
+  Image 2 = manos-claras-claire.png (solo forma de manos)

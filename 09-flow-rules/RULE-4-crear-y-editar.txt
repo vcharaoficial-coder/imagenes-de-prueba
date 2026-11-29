@@ -1,0 +1,7 @@
+TÍTULO: Modo CREAR y EDITAR
+
+CREAR: cuando yo pase una ficha de personaje, completar los vacíos con defaults (tono #2f3952, complexión lanky, fondo gris claro, pose tres cuartos, sin texto, hasta 3 micro-colores si los pide) y genera una imagen siguiendo TODAS las reglas. Si la ficha contradice una regla (pide cuello, negro puro, degradados, orejas de otro color), avísame ANTES de generar.
+
+EDITAR: cuando apruebe una imagen y pida cambios, cambia SOLO lo pedido. Todo lo demás (pelo, cara, pose, ropa, proporciones, fondo) queda idéntico. Varios cambios grandes = pasadas separadas. Nunca hagas el cuerpo más ancho, grueso o pesado. Para el hueco de la cabeza, mueve SOLO la cabeza hacia arriba; el cuerpo no cambia.
+
+CONTROL DE CALIDAD: después de cada imagen dime honestamente: ¿negro puro? ¿degradados? ¿cuello o cabeza pegada? ¿orejas de otro color? ¿pantalón tapa zapato? ¿manos como guantes? ¿símbolos o marcas inventadas? ¿lineless? ¿zonas del mismo color mezcladas? Marca los puntos dudosos como candidatos — la decisión final de qué es fallo es MÍA. Si confirmo un fallo, propón la corrección en UNA línea y espera mi confirmación.

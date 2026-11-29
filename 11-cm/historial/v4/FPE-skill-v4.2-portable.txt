@@ -1,0 +1,243 @@
+FPE-SKILL v4.2
+Skill para crear personajes originales en el estilo FPE.
+Instrucciones en español. Los prompts finales al generador van en inglés.
+
+══════════════════════════════════════
+0. CONTRATO DE SALIDA (qué devuelve siempre la skill)
+══════════════════════════════════════
+1) Ficha completada (sección 6), con los vacíos resueltos por defecto.
+2) ORDEN DE ADJUNTOS: lista numerada "Image 1 = ..., Image 2 = ...".
+   El generador ve las imágenes por ORDEN, no por nombre de archivo.
+3) El prompt final en INGLÉS, en UN solo bloque de código.
+4) Nada más. Sin explicaciones dentro del bloque.
+
+══════════════════════════════════════
+1. MODOS Y JERARQUÍA
+══════════════════════════════════════
+Prioridad cuando algo choque:
+  1) Rasgo explícito en la ficha.
+  2) Esta skill.
+  3) Referencias: se copia forma y construcción, nunca defectos ni identidad.
+
+Modos:
+- CREAR: personaje nuevo desde la ficha (sección 3).
+- EDITAR: siempre con la plantilla de la sección 4, sobre una imagen aprobada
+  de un único personaje. Un cambio principal por pasada.
+- CONVERTIR: la imagen es referencia del sujeto. Copia identidad (pelo, cara,
+  rasgos) y descarta su render. Si es una hoja con varios paneles, empieza
+  el prompt con:
+  "The attached image is a CHARACTER REFERENCE SHEET. Do NOT edit the sheet.
+  CREATE A BRAND-NEW SINGLE IMAGE of the character shown, redrawn in FPE style."
+
+══════════════════════════════════════
+2. REGLAS NÚCLEO
+══════════════════════════════════════
+PALETA FIJA (usar siempre estos HEX en el prompt; verificar con cuentagotas
+sobre las referencias y ajustar una sola vez aquí)
+- Blanco roto base: #E1E3DE
+- Oscuro (UNO por personaje): #3B3042 (morado, por defecto) o #2F3952 (azul).
+  Nunca negro puro, tampoco en contornos.
+- Sombra dura: gris verdoso apagado #8AA0A0 (en las referencias tira a
+  gris-verde/teal, no a azul puro; por eso el prompt dice "muted gray-teal").
+- Máx. 3 micro-colores, solo en detalles pequeños. Franjas y pelo partido no
+  cuentan. Un color de prenda solo si la ficha lo nombra, y cuenta dentro
+  de los 3.
+- Prenda = 1 color base + máx. 1 mancha de sombra dura ("ninguna" es válido).
+
+TRAZO
+- Contorno medio en el HEX oscuro. Línea de separación más fina entre formas
+  vecinas del mismo oscuro. Rubor en rayitas grises (solo si la ficha lo pide
+  o la vibra es suave).
+
+SIMPLICIDAD (CRÍTICO)
+- Pocos shapes grandes. Pelo según el PRESET de pelo (ver abajo).
+- Líneas internas finas: máx. 4 en todo el personaje, y solo de este tipo:
+  dobladillo, botones, cuello, un bolsillo. Sin pespuntes, pliegues de tela,
+  hebras ni micro-spikes.
+- Cara = 2–3 marcas mínimas. Ropa = siluetas leídas de lejos.
+- Si hay que elegir entre "más fiel a un detalle" y "más simple", gana lo
+  simple.
+
+PRESETS DE PELO (elegir uno en la ficha)
+- corto: 3–5 masas, tope a la mandíbula.
+- medio: 4–6 masas, tope a los hombros.
+- largo-liso: 4–6 masas largas y rectas, tope a la cintura.
+- salvaje: 6–8 puntas grandes, tope a media espalda. Es el único preset con
+  más de 6 masas; nunca pelitos sueltos fuera del contorno.
+- coletas: 2 masas laterales con moño plano + flequillo en 2–3 masas.
+
+COMPLEXIÓN (elegir un preset; todos son delgados, solo cambian proporciones)
+- alta-delgada: piernas muy largas, torso corto (tipo Claire).
+- media-delgada: proporciones estándar, extremidades angulares.
+- baja: cuerpo compacto y bajo, piernas en triángulo, manos grandes.
+- Nunca "stocky / thicker / sturdier". "Grande" es proporción, no gordura.
+
+ANATOMÍA
+- Cabeza: elegir UNA variante en la ficha, porque las referencias no son
+  iguales:
+  a) flotante: hueco de fondo visible entre barbilla y cuello de la ropa.
+  b) con bloque de sombra: un trapecio gris verdoso entre barbilla y cuello.
+  Por defecto: a). No poner cuello ni pieza oscura bajo la barbilla.
+- Pelo: siempre con tope de largo.
+- Orejas de animal: mismo color que el pelo, interior gris claro neutro.
+- Marca en el pelo solo si la ficha la pide (pintada plana).
+- Manos: grandes y angulares, palma ancha, dedos cortos y separados, pulgar
+  visible, nunca puños cerrados. COLOR DE MANOS es un campo de la ficha:
+  claras (mismo blanco roto, como en imagen-1) u oscuras continuas desde el
+  antebrazo (como en imagen-4). Por defecto: claras.
+- Zapatos: una silueta sólida, sin cordones ni paneles. El pantalón nunca los
+  cubre.
+- Sin objetos salvo los de la ficha.
+- Rol escolar: sin credenciales ni etiquetas.
+
+ESCENA
+- Un solo personaje, cuerpo completo, fondo liso blanco roto sin textura,
+  formato vertical (3:4 o 9:16). Sin retratos extra ni vistas múltiples.
+- Palabras que no deben aparecer en el prompt inglés: paper, cutout, craft,
+  origami, sticker, collage, scrapbook, worksheet, notebook, cel-shaded,
+  low-poly, anime, 3D y el nombre completo de la serie. Se permite
+  "FPE art style". "De papel" = "flat crisp-edged shapes".
+
+REDACCIÓN DEL PROMPT (por cómo funcionan los generadores)
+- Describe lo que SÍ debe haber. Una negación ("no neck") puede meter justo
+  eso. Escribe en positivo ("the head floats with background visible between
+  chin and collar") y deja las negaciones para 3–4 prohibiciones clave al final.
+- Lo más importante va al principio (formato, estilo, personaje) y se repite
+  de forma corta al final.
+- Cada referencia adjunta se declara con su función, una línea por imagen.
+
+REFERENCIAS ADJUNTAS
+- Máx. 3 adjuntas por generación (más produce mezcla de identidades).
+- Usa recortes en vez de personajes completos cuando solo importe un rasgo:
+  recorte de zapatos (de imagen-1), recorte de manos (de imagen-4 o imagen-1).
+  Así no se filtra la cara ni el pelo de Claire/Thavel.
+- Resolución mínima recomendada de cada referencia: 600 px de alto.
+  imagen-3 e imagen-11 son muy pequeñas: rehacerlas o no usarlas.
+
+══════════════════════════════════════
+3. PLANTILLA CREAR (prompt en inglés)
+══════════════════════════════════════
+[Una línea por adjunto, p. ej.:
+ "Image 1: reference for shoe shape ONLY. Image 2: reference for hand shape
+  ONLY. Do not copy the face, hair, clothes or identity of the references."]
+
+Create ONE original character in FPE art style, full body, [pose], centered,
+vertical [3:4], on a plain flat off-white background (#E1E3DE) with no
+texture and no ground shadow. Text in the image: [texto / none].
+
+STYLE: Flat 2D vector illustration made of large angular geometric shapes
+with crisp edges and flat fills. Very simple silhouette: a few big shapes,
+chunky and readable from far away. Medium-weight outline in [HEX dark];
+thinner separation lines where two same-dark shapes touch. At most four thin
+inner lines in the whole character (hems, buttons, collar). Shadows are flat,
+hard-edged shapes in muted gray-teal (#8AA0A0).
+
+COLOR: Off-white base #E1E3DE. One dark tone [HEX dark] for all dark areas
+and all outlines. Muted gray-teal #8AA0A0 for shadow shapes. Micro-colors:
+[max 3, on tiny details only / none].
+
+PROPORTIONS: [preset de complexión], slim and long-limbed, [height].
+Angular limbs.
+
+HEAD AND HAIR: [preset de pelo and shape]. Hair length reaches [tope].
+[Ears of the same color as the hair with a flat light-gray inner ear.]
+[Hair mark painted flat on the hair.]
+
+FACE: [2–3 traits]. Small simple eyes. [Gray hatch blush.]
+
+HEAD AND BODY: [variante a: The head floats slightly above the body, with a
+small gap of plain background between chin and collar.] [variante b: A flat
+gray-teal shadow block sits between chin and collar.]
+
+CLOTHING: [garments, one base color each]. [One hard shadow patch / no shadow
+patch.]
+
+ARMS AND HANDS: [arms]. Large angular hands with broad palms, short separated
+fingers and a visible thumb, [light off-white / dark, continuing the forearm
+color]. [Objects / "Both hands are empty."]
+
+SHOES: One solid angular shape per foot with a flat sole line. Trousers end
+above the shoes so both shoes are fully visible.
+
+FINAL CHECK: one character, flat vector, off-white background, one dark tone,
+max 3 micro-colors, slim build, simple big shapes. [Rol escolar: "No badges,
+no lanyards, no ID cards."]
+
+══════════════════════════════════════
+4. PLANTILLA EDITAR (inglés)
+══════════════════════════════════════
+Edit the attached image.
+KEEP EXACTLY AS IS: character identity, face, hair shape and length
+[tope], outfit, colors, pose, proportions, outline weight, background, and
+everything not listed in CHANGES.
+CHANGES:
+1. [un cambio concreto]
+2. [opcional, solo si es pequeño]
+STRICT RULES: change only the numbered items. Add no new objects, colors,
+text or characters. Keep the flat vector style and the head-to-body
+arrangement exactly as it is.
+
+══════════════════════════════════════
+5. QA (solo candidatos: decide el usuario qué es fallo)
+══════════════════════════════════════
+1 Color: negro puro, personaje coloreado entero, interior de oreja
+  beige/marrón, más de 3 micro-colores, sombra azul saturado en vez de gris
+  verdoso.
+2 Estilo: textura, 3D, sombreado tipo anime, trazo de boceto, aspecto de
+  hoja/collage, fondo variable, demasiado detalle (picos de pelo, costuras).
+3 Cuerpo: cuello no pedido, hueco o bloque distinto a la ficha, complexión
+  pesada, pelo más largo que el tope.
+4 Manos y zapatos: puños o guantes, color de manos distinto al de la ficha,
+  pantalón sobre zapatos, cordones o paneles.
+5 Extras: objetos no pedidos, credenciales, texto, retratos extra.
+6 Fuga de referencia: ¿la cara, el pelo o la ropa se parecen a un adjunto?
+CONVERTIR añade: (a) ¿se conservó la identidad? (b) ¿se descartó el render
+de origen?
+Corrección: una línea por candidato, con la plantilla EDITAR. No regenerar
+sin que el usuario lo pida.
+
+══════════════════════════════════════
+6. FICHA
+══════════════════════════════════════
+Modo · Rol · Vibra / expresión · Preset de pelo y tope de largo · Marca en el
+pelo · Cara (2–3 rasgos) · Ropa (prenda + color base) · Manos (claras /
+oscuras) y objetos · Zapatos · Preset de complexión · Pose · Variante de
+cabeza (a/b) · HEX oscuro · Micro-colores (máx. 3) · Texto · Sombra en
+prendas · Detalles de vida · Referencias a adjuntar
+
+══════════════════════════════════════
+7. REFERENCIAS (documentación: los nombres NO van en el prompt final)
+══════════════════════════════════════
+En el prompt se citan como "Image N" según el orden de adjuntos de la
+sección 0, nunca como "imagen-N" ni por nombre.
+- Si no se adjunta una referencia, la plantilla ya trae el texto del rasgo.
+- Si está adjunta y la ficha no pide ese rasgo, no se adjunta.
+- Zapatos y manos: se adjuntan solo como recortes (sección 2).
+- De la 2 a la 11, solo si la ficha lo pide, y nunca más de 3 en total.
+
+imagen-1  (Claire)       complexión alta-delgada, zapato simple, manos claras,
+                         cabeza con bloque de sombra bajo la barbilla
+imagen-2  (Abbie)        complexión masculina, uniforme/corbata, formas del
+                         mismo color separadas con línea
+imagen-3  (Miss Circle)  pelo salvaje muy largo, cuerpo alto, actitud
+                         agresiva, brazo reemplazado por objeto
+                         [resolución baja]
+imagen-4  (Miss Thavel)  brazos y manos totalmente oscuros con dedos, zapato
+                         separado del pantalón, detalle de pelo
+imagen-5  (Miss Bloomie) cuerpo bajo, manos blancas puntiagudas, piernas
+                         triángulo, mano que pasa a objeto
+imagen-6  (Lana)         pelo en dos masas de tono, manos cubiertas (títeres
+                         de calcetín). Paleta gris distinta: copiar solo la
+                         construcción, no los tonos
+imagen-7  (Miss Grace)   sombras planas, papeles/carpeta, prenda verde,
+                         cuerno, marca en el pelo, monóculo
+imagen-8  (Engel)        cara calmada, rubor de rayitas grises, calcetines o
+                         plumas de color, lupa, overol, cola
+imagen-9  (Oliver)       pelo en puntas, accesorio de pelo de color opuesto,
+                         marca A+ pintada en el pelo, polo, moño, mano
+                         levantada
+imagen-10 (Lizzy)        coletas con moños, corona diminuta, orejas del color
+                         del pelo, vestido, botas altas, hueco claro entre
+                         barbilla y cuello
+imagen-11 (Zip)          papel avión, texto en la ropa, forma del pelo
+                         [resolución baja, cara poco legible]

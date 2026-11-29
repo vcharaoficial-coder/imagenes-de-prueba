@@ -1,0 +1,22 @@
+MODO: CREAR
+ROL: estudiante
+VIBRA / EXPRESIÓN: calmada, mirada suave
+PRESET DE PELO: coletas (2 masas laterales + flequillo 2–3 masas),
+  fill #3B3042; orejas del mismo color que el pelo
+MARCA EN EL PELO: ninguna
+CARA: (1) dos ojos simples visibles (2) sonrisa chica (3) sin cejas fuertes
+ROPA: vestido / falda un fill #E1E3DE; sin logos
+MANOS: claras; vacías
+ZAPATOS: botas altas #3B3042 (construcción tipo botas, no copiar identidad)
+PRESET DE COMPLEXIÓN: media-delgada
+POSE: frontal relajada
+VARIANTE DE CABEZA: a) flotante
+HEX OSCURO: #3B3042
+MICRO-COLORES: ninguno
+TEXTO: ninguno
+SOMBRA EN PRENDAS: una mancha #8AA0A0
+DETALLES DE VIDA: no
+REFERENCIAS (máx 3, orden):
+  Image 1 = botas-lizzy.png (solo botas)
+  Image 2 = orejas-pelo-lizzy.png (solo orejas=color pelo + peinado)
+  Image 3 = manos-claras-claire.png (solo manos)

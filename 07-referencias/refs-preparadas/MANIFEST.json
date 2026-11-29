@@ -1,0 +1,405 @@
+[
+  {
+    "file": "ancla-claire-full.png",
+    "source": "imagen-1.png",
+    "kind": "full",
+    "size": [
+      888,
+      1386
+    ]
+  },
+  {
+    "file": "zapatos-claire.png",
+    "source": "imagen-1.png",
+    "kind": "crop",
+    "frac": [
+      0.15,
+      0.78,
+      0.95,
+      0.99
+    ],
+    "size": [
+      1383,
+      600
+    ]
+  },
+  {
+    "file": "zapatos-claire-sin-gato.png",
+    "source": "imagen-1.png",
+    "kind": "crop",
+    "frac": [
+      0.05,
+      0.78,
+      0.55,
+      0.99
+    ],
+    "size": [
+      865,
+      600
+    ]
+  },
+  {
+    "file": "manos-claras-claire.png",
+    "source": "imagen-1.png",
+    "kind": "crop",
+    "frac": [
+      0.05,
+      0.38,
+      0.95,
+      0.58
+    ],
+    "size": [
+      1632,
+      600
+    ]
+  },
+  {
+    "file": "pelo-bob-claire.png",
+    "source": "imagen-1.png",
+    "kind": "crop",
+    "frac": [
+      0.15,
+      0.02,
+      0.85,
+      0.28
+    ],
+    "size": [
+      974,
+      600
+    ]
+  },
+  {
+    "file": "ancla-abbie-full.png",
+    "source": "imagen-2.png",
+    "kind": "full",
+    "size": [
+      570,
+      758
+    ]
+  },
+  {
+    "file": "pelo-abbie.png",
+    "source": "imagen-2.png",
+    "kind": "crop",
+    "frac": [
+      0.15,
+      0.0,
+      0.85,
+      0.32
+    ],
+    "size": [
+      957,
+      600
+    ]
+  },
+  {
+    "file": "manos-claras-abbie.png",
+    "source": "imagen-2.png",
+    "kind": "crop",
+    "frac": [
+      0.0,
+      0.35,
+      1.0,
+      0.62
+    ],
+    "size": [
+      1619,
+      600
+    ]
+  },
+  {
+    "file": "zapatos-abbie.png",
+    "source": "imagen-2.png",
+    "kind": "crop",
+    "frac": [
+      0.15,
+      0.82,
+      0.85,
+      1.0
+    ],
+    "size": [
+      1684,
+      600
+    ]
+  },
+  {
+    "file": "uniforme-abbie.png",
+    "source": "imagen-2.png",
+    "kind": "crop",
+    "frac": [
+      0.2,
+      0.28,
+      0.8,
+      0.75
+    ],
+    "size": [
+      557,
+      600
+    ]
+  },
+  {
+    "file": "ancla-thavel-full.png",
+    "source": "imagen-4.png",
+    "kind": "full",
+    "size": [
+      723,
+      1000
+    ]
+  },
+  {
+    "file": "manos-oscuras-thavel.png",
+    "source": "imagen-4.png",
+    "kind": "crop",
+    "frac": [
+      0.0,
+      0.25,
+      1.0,
+      0.55
+    ],
+    "size": [
+      1380,
+      600
+    ]
+  },
+  {
+    "file": "zapatos-thavel.png",
+    "source": "imagen-4.png",
+    "kind": "crop",
+    "frac": [
+      0.2,
+      0.82,
+      0.85,
+      1.0
+    ],
+    "size": [
+      1493,
+      600
+    ]
+  },
+  {
+    "file": "brazos-oscuros-thavel.png",
+    "source": "imagen-4.png",
+    "kind": "crop",
+    "frac": [
+      0.0,
+      0.22,
+      1.0,
+      0.7
+    ],
+    "size": [
+      690,
+      480
+    ]
+  },
+  {
+    "file": "ancla-oliver-full.png",
+    "source": "imagen-9.png",
+    "kind": "full",
+    "size": [
+      576,
+      1018
+    ]
+  },
+  {
+    "file": "polo-oliver.png",
+    "source": "imagen-9.png",
+    "kind": "crop",
+    "frac": [
+      0.15,
+      0.22,
+      0.85,
+      0.48
+    ],
+    "size": [
+      831,
+      600
+    ]
+  },
+  {
+    "file": "pelo-oliver.png",
+    "source": "imagen-9.png",
+    "kind": "crop",
+    "frac": [
+      0.1,
+      0.0,
+      0.9,
+      0.28
+    ],
+    "size": [
+      885,
+      600
+    ]
+  },
+  {
+    "file": "marca-pelo-oliver.png",
+    "source": "imagen-9.png",
+    "kind": "crop",
+    "frac": [
+      0.35,
+      0.05,
+      0.7,
+      0.22
+    ],
+    "size": [
+      634,
+      600
+    ]
+  },
+  {
+    "file": "ancla-lizzy-full.png",
+    "source": "imagen-10.png",
+    "kind": "full",
+    "size": [
+      678,
+      1553
+    ]
+  },
+  {
+    "file": "botas-lizzy.png",
+    "source": "imagen-10.png",
+    "kind": "crop",
+    "frac": [
+      0.2,
+      0.78,
+      0.85,
+      1.0
+    ],
+    "size": [
+      1250,
+      600
+    ]
+  },
+  {
+    "file": "orejas-pelo-lizzy.png",
+    "source": "imagen-10.png",
+    "kind": "crop",
+    "frac": [
+      0.15,
+      0.0,
+      0.85,
+      0.25
+    ],
+    "size": [
+      1189,
+      600
+    ]
+  },
+  {
+    "file": "ancla-grace-full.png",
+    "source": "imagen-7.png",
+    "kind": "full",
+    "size": [
+      463,
+      960
+    ]
+  },
+  {
+    "file": "prenda-verde-grace.png",
+    "source": "imagen-7.png",
+    "kind": "crop",
+    "frac": [
+      0.15,
+      0.22,
+      0.85,
+      0.55
+    ],
+    "size": [
+      539,
+      600
+    ]
+  },
+  {
+    "file": "manos-chicas-grace.png",
+    "source": "imagen-7.png",
+    "kind": "crop",
+    "frac": [
+      0.0,
+      0.45,
+      1.0,
+      0.72
+    ],
+    "size": [
+      944,
+      600
+    ]
+  },
+  {
+    "file": "ancla-engel-full.png",
+    "source": "imagen-8.png",
+    "kind": "full",
+    "size": [
+      583,
+      954
+    ]
+  },
+  {
+    "file": "cara-suave-engel.png",
+    "source": "imagen-8.png",
+    "kind": "crop",
+    "frac": [
+      0.2,
+      0.0,
+      0.8,
+      0.28
+    ],
+    "size": [
+      734,
+      600
+    ]
+  },
+  {
+    "file": "manos-engel.png",
+    "source": "imagen-8.png",
+    "kind": "crop",
+    "frac": [
+      0.0,
+      0.4,
+      1.0,
+      0.65
+    ],
+    "size": [
+      1366,
+      600
+    ]
+  },
+  {
+    "file": "ancla-circle-full.png",
+    "source": "imagen-3.png",
+    "kind": "full",
+    "size": [
+      1032,
+      1051
+    ],
+    "note": "LOW_DETAIL_SOURCE"
+  },
+  {
+    "file": "ancla-bloomie-full.png",
+    "source": "imagen-5.png",
+    "kind": "full",
+    "size": [
+      803,
+      1000
+    ],
+    "note": "ok"
+  },
+  {
+    "file": "ancla-lana-full.png",
+    "source": "imagen-6.png",
+    "kind": "full",
+    "size": [
+      700,
+      999
+    ],
+    "note": "ok"
+  },
+  {
+    "file": "ancla-zip-full.png",
+    "source": "imagen-11.png",
+    "kind": "full",
+    "size": [
+      836,
+      1000
+    ],
+    "note": "LOW_RES_SOURCE_prefer_avoid_for_face"
+  }
+]

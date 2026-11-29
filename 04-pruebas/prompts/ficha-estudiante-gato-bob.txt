@@ -1,0 +1,86 @@
+MODO: CREAR
+
+ROL: estudiante. Look tranquilo y seguro, con burla suave. Sin bata,
+  sin blazer, sin credenciales, sin aire de staff.
+  (NO es Claire ni ningún cast: OC. El gato se asoma detrás de LA PIERNA
+  DEL PERSONAJE, no nombrar Claire en el prompt EN.)
+
+PELO Y TOPE DE LARGO: bob corto en 3–5 masas/mechones rectos desiguales
+  (pocas masas grandes, cero pelitos). Fill blanco hueso #e1e3de.
+  Contorno del pelo en el HEX oscuro #2f2a3d (nunca #000000). Flequillo
+  largo tapa el ojo izquierdo del personaje. Orejas de gato puntiagudas
+  arriba: exterior mismo fill que el pelo (#e1e3de); interior gris claro
+  neutro plano. Tope: bob corto — no pasa de la mandíbula / apenas bajo
+  la oreja. Sin marca, letra ni símbolo en el pelo.
+
+MARCA EN EL PELO: ninguna.
+
+CARA (3 rasgos):
+  1) un solo ojo visible, grande y ovalado, pupila del tono oscuro
+     mirando de lado;
+  2) sobre el ojo tapado: una línea curva simple (ojo cerrado);
+  3) sonrisa mínima en "u", sin dientes.
+  Sin cejas. Sin nariz. Cara off-white plana. Casi cero líneas extra.
+
+ROPA (casi monocromo + un acento):
+  - Polo de cuello: corte horizontal duro en DOS fills planos (no
+    degradado) — mitad superior gris verdoso #7f9a9a, mitad inferior
+    blanco hueso #e1e3de; dos botones circulares del tono oscuro.
+    (Excepción de ficha: dos fills en una prenda, borde duro.)
+  - Pañuelo / corbatín rombo #2f2a3d.
+  - Shorts blanco hueso; un bolsillo lateral simple (1 línea máx.) y
+    dobladillo; pocas líneas.
+  - Medias / piernas: parte superior gris verdoso #7f9a9a, resto
+    blanco hueso (corte duro, sin degradado).
+
+MANOS Y OBJETOS: ninguna. Ambas manos en la cintura. Mangas y manos
+  muy anchas y angulares, casi bloques (manos de estudiante claras /
+  off-white; no brazos de profesor oscuros). Sin guantes. Sin props:
+  "No objects, no props in either hand."
+
+ZAPATOS: botas bajas gruesas #2f2a3d, una franja blanca hueso en el
+  tobillo; silueta tipo imagen-1 (sólida, sin cordones ni paneles).
+  Shorts no las tapan.
+
+COMPLEXIÓN: muy delgada, piernas largas finas, torso corto. Andrógina /
+  femenina.
+
+POSE: de pie, manos en la cintura, peso a un lado, cabeza un poco
+  ladeada. Mirada de lado. Actitud tranquila, segura, burla suave.
+
+HEX OSCURO: #2f2a3d
+  (reemplaza cualquier "negro"; nunca #000000. Distinto del default
+  #2f3952 a propósito.)
+
+MICRO-COLORES: (1) gris verdoso #7f9a9a en polo + medias.
+  Blanco hueso y #2f2a3d no cuentan. El aro gris claro de los ojos del
+  gato cuenta como (2) #c9cdd0 si el gato va en la imagen.
+
+TEXTO: ninguno.
+
+SOMBRA EN PRENDAS: una mancha dura sutil en un costado del polo.
+  Shorts sin mancha.
+
+DETALLES DE VIDA: máx. 1 — opcional máscara de sombra facial plana
+  gris; sin blush de color. Priorizar SIMPLICIDAD (pocas masas).
+
+COMPAÑERO (gato) — excepción de escena: un segundo elemento chico,
+  NO un segundo personaje completo de cuerpo entero:
+  - Rol: mascota/compañero tímido, curioso, misterioso.
+  - Solo asoma la parte superior detrás de la bota/pierna del
+    estudiante: silueta baja redondeada #2f2a3d, dos orejas puntiagudas.
+  - Cara: dos ojos círculo con aro #c9cdd0 y centro oscuro; sin boca.
+  - Sin ropa, sin patas visibles, sin props.
+  - Compacto, agachado, medio escondido.
+
+REFERENCIAS A ADJUNTAR:
+  imagen-1 (zapatos / botas bajas)
+  imagen-10 (orejas del color del pelo, si ayuda)
+  (manos: según ficha = bloques anchos; no forzar imagen-4)
+
+AVISOS DE CONFLICTO (skill):
+  1) Polo y medias con dos fills → pedido explícito; borde duro, no blend.
+  2) Gato = segundo ser → limitado a “solo asoma la cabeza/lomo”; si el
+     motor dibuja dos full-bodies, es fallo.
+  3) “Negro” → siempre #2f2a3d.
+  4) No escribir Claire ni nombres de cast en el prompt EN.

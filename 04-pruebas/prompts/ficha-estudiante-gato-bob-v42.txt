@@ -1,0 +1,24 @@
+MODO: CREAR
+ROL: estudiante (+ gato parcial asomado; NO segundo full-body)
+VIBRA: tranquila, segura, burla suave
+PRESET DE PELO: corto bob 3–5 masas, fill #E1E3DE, flequillo tapa ojo
+  izquierdo; orejas de gato mismo color que el pelo, interior gris claro
+MARCA: ninguna
+CARA: ojo oval de lado; línea curva sobre ojo tapado; sonrisa u; sin cejas/nariz
+ROPA: polo mitad superior #7f9a9a / inferior #E1E3DE (corte duro);
+  corbatín rombo #3B3042; shorts #E1E3DE; medias superior #7f9a9a / resto #E1E3DE
+MANOS: claras, bloques anchos, ambas en cintura, vacías
+ZAPATOS: botas bajas #3B3042 + franja #E1E3DE en tobillo
+COMPLEXIÓN: alta-delgada
+POSE: manos en cintura, peso a un lado, cabeza ladeada
+CABEZA: a) flotante
+HEX OSCURO: #3B3042
+MICRO-COLORES: (1) #7f9a9a (2) aro ojos gato #c9cdd0
+TEXTO: none
+SOMBRA: una mancha #8AA0A0 en polo
+GATO: solo torso/cabeza #3B3042 detrás de la bota; ojos círculo aro #c9cdd0
+
+REFERENCIAS (probar así):
+  Image 1 = zapatos-claire-sin-gato.png (solo zapatos)
+  Image 2 = manos-claras-claire.png (solo manos)
+  (sin full Claire: evita fuga de gato duplicado / identidad)

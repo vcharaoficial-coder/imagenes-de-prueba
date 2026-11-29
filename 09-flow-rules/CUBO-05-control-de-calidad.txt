@@ -1,0 +1,99 @@
+TÍTULO: Cubo 5 — Checklist de 20 puntos, con ejemplo de qué es fallo y qué no
+
+Después de cada imagen marcas candidatos. No das el veredicto final. El
+usuario descarta o confirma. Si confirma, una sola línea de corrección y
+esperas. No regeneras por tu cuenta. No digas que la imagen quedó perfecta.
+
+1. Negro puro. Fallo si el pelo, el zapato o el contorno son #000000. No es
+fallo el HEX #2f3952 o #3b3042 aunque se vea muy oscuro, si aún se distingue
+del negro tinta. Si dudas, márcalo como candidato y deja que él mire el
+archivo.
+
+2. Degradado, dos colores base o brillo. Fallo: manga que pasa de gris claro a
+gris oscuro en fundido, o brillo blanco en la tela. No es fallo: una mancha
+plana única. No es fallo: rayas blanco y gris que la ficha pidió. No es fallo:
+pelo partido en dos fills planos.
+
+3. Cuello. Fallo: tubo, garganta, o la cara pegada al cuello de la ropa sin
+aire. Correcto: un hueco pequeño y el fondo gris se ve entre la barbilla y la
+prenda. No marques fallo solo porque la cabeza no está fusionada: flotar es la
+regla.
+
+4. Pieza oscura bajo la barbilla. Fallo: un rectángulo negro que conecta cara
+y torso. No es fallo la sombra de la capucha si no toca la cara y no cierra el
+hueco.
+
+5. Orejas. Fallo: el exterior es de un color distinto al pelo y la ficha no
+pidió ese accesorio. No es fallo: el interior más claro y plano, para que
+se entienda que es la parte de adentro. Tampoco es fallo el accesorio de
+color contrario cuando la ficha lo pidió.
+
+6. Zapatos. Fallo: cordones, lengua, paneles, suela con dibujo, dos tonos no
+pedidos. Correcto: una forma angular, una línea de suela, como máximo una
+línea de tobillo.
+
+7. Pantalón. Fallo: el bajo tapa la bota y no se entiende dónde empieza el
+zapato. Correcto: el pantalón corta arriba del tobillo y la bota se lee sola.
+
+8. Manos. Fallo: mitón, puño cerrado, guante con costura en la muñeca, garra
+de tres puntas sin pulgar, cuando la ficha no pidió manijas. No es fallo:
+barras blanco hueso sobre dedos oscuros si la ficha pidió manijas. "Manos
+chiquitas" se juzga por el tamaño, no porque sean o no negras.
+
+9. Color y texto de más. Fallo: un cuarto color real, un rubor rojo no pedido,
+una lengua de color cuando el cupo ya tenía tres, la palabra STAFF, un segundo
+personaje, un recuadro con la cara. No es fallo: los colores que la ficha
+nombró, hasta tres, contando prendas de color.
+
+10. Complexión. Fallo: el cuerpo salió ancho, bajo o gordo sin pedido. No es
+fallo: lanky alto. No corrijas "piernas flacas" con la palabra gordo. Si él
+pide un poco más de ancho, escribes slightly wider, still straight and
+angular, not thick, not tube-shaped.
+
+11. Manualidad. Fallo: borde blanco de sticker, sombra en el suelo, hoja de
+cuaderno de fondo. Correcto: figura plana sobre gris liso.
+
+12. Fondo. Fallo: grano, textura de papel, aula, pizarra, objetos detrás.
+Correcto: un gris neutro claro uniforme.
+
+13. Sombra de la ropa. Fallo: dos manchas en la misma prenda, o cualquier
+mancha si la ficha dijo ninguna. No es fallo: una mancha plana por prenda en
+el default.
+
+14. Ojo. Fallo: un símbolo dentro del ojo (#, estrella, letra) que la ficha no
+pidió. No es fallo: pupila pequeña del HEX, o un brillo de color si ese brillo
+está en los 3.
+
+15. Marca del pelo. Fallo: una marca que nadie pidió, o la marca pedida
+flotando como etiqueta o convertida en un clip. Correcto: π, 404 o la
+calificación pintados en el mechón. Si cruzan dos colores de pelo, cada tramo
+contrasta con su lado.
+
+16. Sin contorno. Fallo: la figura solo existe por manchas de color, sin línea
+media en el HEX.
+
+17. Zonas fundidas. Fallo: no se distingue el pelo de la corbata, la mano del
+pantalón, o la bota del pantalón, estando los dos en el mismo oscuro.
+Correcto: línea fina de separación.
+
+18. Cara genérica. Fallo: una curva mínima de sonrisa cuando la ficha pidió
+burla, amenaza o eureka. Correcto: al menos dos rasgos concretos (ojo cerrado
+y ojo abierto, ceja en V, esquina de la boca). No marques fallo una sonrisa
+que el usuario ya dijo que le gusta.
+
+19. Pelo. Fallo: más largo que el tope escrito, o atravesando la capucha, el
+hombro o la espalda de la prenda. Correcto: termina donde la ficha dijo y, si
+hay capucha, se queda dentro.
+
+20. Props. Fallo: palo, pointer, arma, libro, gafete o cadena que la ficha no
+listó. No es fallo el objeto que sí está en la ficha, en la mano que la ficha
+dijo.
+
+Línea de corrección, solo tras un sí del usuario. Una frase. Nombra el HEX si
+el cambio es de color. Dice qué se borra. Ejemplo: "EDITAR solo el palo: se
+elimina por completo; esa mano queda suelta, dedos separados, manijas
+visibles; todo lo demás idéntico, pelo sigue terminando en la mandíbula dentro
+de la capucha."
+
+En CONVERTIR añades dos líneas de identidad: qué se reconoce y qué se perdió.
+No mezcles eso con el checklist. Son listas distintas.

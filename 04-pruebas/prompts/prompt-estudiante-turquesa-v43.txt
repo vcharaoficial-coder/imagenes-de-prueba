@@ -1,0 +1,29 @@
+Image 1: full-body art style anchor ONLY. Copy the art style and shape language, not the character. Image 2: full-body reference for the shape of the dark hand and forearm ONLY. Do not copy the face, hair, clothes or identity. Image 3: full-body reference for the shape of the short spiky tail ONLY. Do not copy the face, hair, clothes or identity.
+
+Create ONE original character in FPE art style, full body, relaxed frontal pose, centered, vertical 3:4, on a plain flat off-white background (#E1E3DE) with no texture, no decoration and no ground shadow. Text in the image: none.
+
+SHAPE LANGUAGE: Very large head, about one third of the total height, with a big clean smooth face shape. Very short torso, very long thin legs, huge boxy angular hands, solid block-shaped boots. Hair is made of big flat masses with straight, blunt-cut ends, never small spikes or loose strands. Clothing is 3 or 4 big flat polygons. Three hard-edged diagonal shadow cuts run across the torso, the left sleeve and the legs. Relaxed frontal pose, nearly symmetrical, weight even on both feet.
+
+STYLE: Flat 2D vector illustration made of large angular geometric shapes with crisp edges and flat fills. Medium-weight outline in #3B3042. Almost no inner lines on white areas. Thin light lines are allowed only to separate neighboring dark shapes. Shadows are flat, hard-edged shapes in muted gray-teal (#8AA0A0).
+
+COLOR: Off-white base #E1E3DE. One dark tone #3B3042 for all dark areas and all outlines. Micro-colors on tiny details only: a pale turquoise (#7FB7B0) hair streak, a tiny pale yellow (#E6D28A) glint in the visible eye, and a small muted red (#B0524B) stripe on each knee sock. Accessory colors: muted mustard (#C9A64B) star hairpin and dusty blue (#7C93A8) tail bow.
+
+PROPORTIONS: Tall, slim and long-limbed. Angular limbs.
+
+HEAD AND HAIR: Shoulder-length off-white hair in 5 big flat masses with blunt-cut ends and a long bang covering the left eye. One thick pale turquoise streak runs through the hair on the right side. The hair reaches the shoulders and no further. Cat ears in the same off-white as the hair, with a flat light-gray inner ear. A small diamond mark painted flat on the hair above the forehead in the dark tone. A flat star hairpin on the left side of the hair.
+
+FACE: One large simple eye visible on the right, with a big dark pupil and a tiny pale yellow glint. A small lopsided smirk, one raised eyebrow, flat gray hatch blush.
+
+HEAD AND BODY: A flat gray-teal shadow block sits between chin and collar.
+
+CLOTHING: Off-white short-sleeved shirt with a collar and two buttons. A short dark vest with a dark tie, separated by thin light lines. Off-white shorts with a simple hem. Tall off-white knee socks, each with one small muted red stripe. The shorts end above the socks.
+
+ARMS AND HANDS: The right forearm and hand are completely dark, continuing the sleeve, with a large angular hand with broad palm, short separated fingers and a visible thumb. The left hand is replaced by a large simple pencil with an off-white body, a dark tip and one dark band, continuing the forearm.
+
+SHOES: One solid angular low boot per foot with a flat sole line, fully visible.
+
+TAIL: A short off-white tail with a few big pointed spikes and a flat dusty blue bow.
+
+ACCESSORIES: Star hairpin and tail bow.
+
+FINAL CHECK: one character, flat vector, plain off-white background without decoration, one dark tone, slim build, simple big shapes. No neck piece, no gradients, no pure black, no extra characters, no badges, no lanyards, no ID cards.

@@ -1,0 +1,35 @@
+MODO: CREAR
+Rol: estudiante
+Vibra / expresión: burlona y tranquila
+Pelo: preset medio, 5 masas, tope a los hombros, blanco roto, flequillo
+  largo tapa el ojo izquierdo
+Micro-colores: (1) mecha turquesa pálido #7FB7B0 en el pelo
+  (2) brillo amarillo pálido #E6D28A en el ojo
+  (3) franja roja apagada #B0524B en las medias
+Orejas: de gato, mismo color que el pelo, interior gris claro
+Marca en el pelo: rombo pintado plano en el HEX oscuro
+Cara: un ojo grande visible, sonrisa pequeña ladeada, una ceja levantada,
+  rubor en rayitas grises
+Ropa: camisa blanca manga corta con cuello y dos botones; chaleco corto
+  oscuro con corbata oscura (línea clara fina entre ambos); short blanco
+  con dobladillo; medias altas blancas
+Manos: derecha totalmente oscura desde el antebrazo
+Objeto como extremidad: mano izquierda = lápiz grande
+Zapatos: botas bajas oscuras de bloque
+Complexión: alta-delgada
+Pose: frontal y relajada
+Variante de cabeza: b (bloque de sombra gris verdoso bajo la barbilla)
+HEX oscuro: #3B3042
+Accesorios (con color): pasador estrella mostaza apagado #C9A64B; moño
+  plano azul grisáceo #7C93A8 en la cola
+Detalles de vida: cola corta con puntas
+Texto: ninguno
+Sombras en prendas: 3 cortes diagonales
+
+ADJUNTOS (modo fulls — sin recortes):
+  Image 1 = ancla-estilo-oc01.png / OC-01 completo
+           → solo estilo / shape language
+  Image 2 = imagen-4 completa (Thavel)
+           → solo forma de mano/brazo oscuro
+  Image 3 = imagen-11 completa (Zip)
+           → solo forma de cola corta puntiaguda

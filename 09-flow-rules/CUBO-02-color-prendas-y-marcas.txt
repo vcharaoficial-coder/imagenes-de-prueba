@@ -1,0 +1,73 @@
+TÍTULO: Cubo 2 — Color, prendas, marcas en el pelo y cupo de 3
+
+Un solo oscuro para todo el personaje, contornos incluidos. Si la ficha calla,
+#2f3952. Si pide el morado, #3b3042. No mezcles los dos en el mismo personaje.
+El negro puro #000000 no se usa ni en el pelo, ni en el zapato, ni en la
+pupila, ni en la línea. Cuando la ficha diga "negro", traduces al HEX y lo
+dices en una línea antes de generar. Si el resultado se ve negro tinta, es
+candidato de fallo aunque el prompt llevara el HEX: en la corrección repites
+el HEX en cada zona oscura, no solo una vez.
+
+Prenda, definición que no se puede romper. Una prenda es una zona de ropa con
+UN relleno base. Encima puede haber una sola mancha de sombra, gris o gris
+azulado, borde duro, más oscura que la base. Esa mancha no es un segundo
+color. No es un degradado. No es un brillo. No son dos paneles de distinto
+gris en la misma camisa. Default: una mancha por prenda, chica, en un pliegue
+o bajo el brazo. Si la ficha dice "ninguna", la ropa va lisa y la sombra solo
+puede quedar en piel y cuerpo. Si dice "una mancha", es una, no un sombreado
+de cómic en cada manga.
+
+Ejemplos que están bien. Hoodie gris medio con una mancha más oscura en el
+costado. Pantalón #2f3952 liso con una mancha en una pierna. Vestido off-white
+con dos botones del HEX, que son detalles de línea, no un segundo relleno de
+la tela.
+
+Ejemplos que están mal. Hoodie con degradado de claro a oscuro. Camisa blanca
+con sombra suave de aerógrafo. Dos grises distintos en la misma bata sin que
+uno sea la mancha única. Brillo blanco en la tela.
+
+Patrones que la ficha pide y no son un error. Medias de rayas horizontales
+blanco hueso y gris: se dibujan. No gastan micro-color. No pares el trabajo
+para "proponer un solo color". Pelo partido a la mitad, un lado #2f3952 o
+#3b3042 y el otro blanco hueso, corte recto, sin degradado en la frontera:
+también se dibuja. Una línea amarilla sobre un hoodie verde sí gasta
+micro-color, igual que el verde del hoodie y que un cuchillo rojo. Esos tres
+juntos llenan el cupo. No añadas un cuarto.
+
+Cupo de 3 colores reales. Cuentan: brillo de ojo (ámbar, celeste, rojo,
+violeta), prenda entera de color (hoodie verde), línea de color (amarilla),
+objeto de color (cuchillo rojo, líquido celeste dentro de un matraz), mechón
+teñido, medallón dorado, pluma de color, cinta de monóculo rosa. No cuentan:
+blanco hueso, cualquier gris, el HEX oscuro, las rayas gris con blanco, la
+mancha de sombra, el contorno. Si la ficha nombra uno, usas uno. No rellenes
+hasta tres para "que se vea más lindo". Un rubor rojo cuando se pidió rubor
+gris es un color de más. Una lengua morada cuando ya había dos ojos de color y
+un mechón es un cuarto color: fallo.
+
+Marca en el pelo. Campo de la ficha. Default: ninguna. Si hay una, es la
+única. Va pintada en el mechón, plana, siguiendo la curva o el pico del pelo.
+No es un sticker, no es un clip, no es un papel flotando a dos centímetros del
+flequillo. El π del bully y el 404 del profesor van así. Si el símbolo cruza
+pelo oscuro y pelo claro, la mitad que pisa oscuro se pinta blanco hueso y la
+mitad que pisa claro se pinta con el HEX. Eso ya se logró en el 404 y hay que
+pedirlo con esas palabras, no darlo por hecho. Si la ficha dice "pegado como
+pieza", la pieza toca el pelo y tiene contorno, pero no flota en el vacío.
+Prohibido inventar una segunda marca. Un check que se vuelve un clip es fallo.
+Mechones, ahoge y líneas de flujo no son marcas.
+
+Orejas de animal: el exterior es el mismo fill que el pelo. El interior
+puede ser un gris más claro y plano, para que se lea como la parte de
+adentro. Ese gris no es un micro-color ni un fallo. El exterior de otro
+color solo si la ficha pide el accesorio tipo imagen-9.
+
+Texto en la imagen. Solo el permitido, más la marca del pelo si existe. En rol
+de escuela, alumno, bully, profesor o inspector, el bloque FINAL RULES lleva
+esta frase en inglés: No text, no badges, no lanyards, no ID cards, no staff
+labels. Sin eso, un profesor termina con un gafete que dice STAFF. El fondo no
+tiene letras, ni pizarra escrita, ni etiquetas en la ropa.
+
+Palabras prohibidas en el prompt inglés, porque dibujan una hoja de
+manualidades: paper, cutout, craft, origami, sticker, collage, scrapbook,
+worksheet, notebook. No escribas el nombre completo de la serie. Sí puedes
+escribir FPE, como en "2D flat indie cartoon in the FPE art style". "Orejas de
+papel" se escribe "flat triangular ears with crisp edges".
