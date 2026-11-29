@@ -1,0 +1,15 @@
+02-revisiones
+=============
+
+Qué es
+  Bitácora de auditorías, decisiones de diseño y cambios del proyecto FPE.
+
+Para qué sirve
+  Guardar revisiones numeradas (R01, R02, …): hallazgos, errores de motor,
+  reorganizaciones de carpetas y criterios que no deben perderse.
+
+Contenido típico
+  Informes .md de auditoría, changelogs de versión, notas de reorg.
+
+Regla
+  Cada cambio grande del CM o del flujo debería dejar una nota aquí.

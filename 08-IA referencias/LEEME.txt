@@ -1,0 +1,14 @@
+08-IA referencias
+=================
+
+Qué es
+  Corpus grande de material visual (personajes, color, escenas, extras,
+  utils para skill). Más volumen que 07; menos filtrado “set de las 12”.
+
+Para qué sirve
+  Estudio amplio, búsqueda de rasgos, entrenamiento visual del ojo.
+  Complementa a 07; no lo reemplaza.
+
+Regla
+  Las 12 referencias de producción diaria viven en 07-referencias/.
+  De aquí solo se promueve a 07 lo que pase el filtro de calidad.

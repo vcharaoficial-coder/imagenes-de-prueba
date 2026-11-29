@@ -1,0 +1,18 @@
+04-pruebas
+==========
+
+Qué es
+  Laboratorio de QA: fichas, prompts y resultados generados.
+
+Para qué sirve
+  Probar el CM / portable contra casos reales (regresión, A/B, motores).
+  Comparar salidas y detectar fallos tipicos antes de promover una versión.
+
+Subcarpetas típicas
+  fichas-regresion/  — fichas fijas de control
+  prompts/           — prompts o fichas de experimento
+  resultados/        — imágenes generadas a revisar
+  registro/          — CSV u hojas de seguimiento A/B
+
+Regla
+  Un fallo recurrente aquí debe documentarse en 02-revisiones o en el CM.

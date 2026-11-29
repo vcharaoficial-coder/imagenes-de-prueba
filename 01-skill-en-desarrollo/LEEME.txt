@@ -1,7 +1,16 @@
-Esta carpeta quedó como LEGACY (skill modular ~v3.1).
+01-skill-en-desarrollo
+======================
 
-El sistema actual es el Cerebro Maestro en:
-  ../11-cm/activo/
+Qué es
+  Carpeta LEGACY del skill modular antiguo (~v3.x): modes, style-rules,
+  qa-checklist, portable-master-prompt, etc.
 
-No editar aquí para producción. Si hace falta algo de modes/qa viejos,
-copiarlo al CM o a 02-revisiones, no seguir hinchando esta carpeta.
+Para qué sirve
+  Consulta histórica. No es la fuente de producción actual.
+
+Dónde está lo activo
+  ../11-cm/activo/  → Cerebro Maestro + portable + ficha (versión en uso).
+
+Regla
+  No editar aquí para trabajo nuevo. Si algo de esta carpeta sigue siendo útil,
+  cópialo al CM o documéntalo en 02-revisiones.

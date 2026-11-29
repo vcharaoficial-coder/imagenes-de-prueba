@@ -12,18 +12,20 @@ Objetivo: skill / Cerebro Maestro que replica el estilo **Fundamental Paper Educ
 
 ## Mapa de carpetas
 
+Cada carpeta tiene un `LEEME.txt` con su función. Resumen:
+
 | Carpeta | Para qué |
 |---------|----------|
 | `11-cm/activo/` | **CM en uso** (brain + portable + ficha). Hoy: **v7.0** |
 | `11-cm/historial/` | CM/portables viejos (v3–v6, NB-corta) |
-| `01-skill-en-desarrollo/` | Material legacy del skill modular (pre-CM); ver nota dentro |
+| `01-skill-en-desarrollo/` | Material legacy del skill modular (pre-CM) |
 | `02-revisiones/` | Auditorías, checklists, changelogs |
 | `03-referencias/` | Subsets curados opcionales |
 | `04-pruebas/` | Prompts de test + resultados QA |
 | `05-borradores/` | Experimentos antes de promover |
 | `06-archivo/` | Baselines muy viejos del skill Cursor |
-| `07-referencias/` | Refs visuales (ancla OC-01, imagen-1..11, frames) |
-| `08-IA referencias/` | Corpus grande (Fandom / utils) |
+| `07-referencias/` | **Las 12 refs** seleccionadas bajo estándares de calidad (+ frames/apoyo) |
+| `08-IA referencias/` | Corpus grande (estudio; no sustituye a 07) |
 | `09-flow-rules/` | Reglas Flow / NB auxiliares |
 | `10-capcut/` | Pack CapCut |
 | `CLAUDE/` | Export / charlas Claude |

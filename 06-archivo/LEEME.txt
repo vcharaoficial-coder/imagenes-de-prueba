@@ -1,0 +1,13 @@
+06-archivo
+==========
+
+Qué es
+  Archivo frío: baselines y copias viejas del skill Cursor / paquetes antiguos.
+
+Para qué sirve
+  Conservar snapshots (v1, v2, v3.1, pre-v3.1) por si hay que recuperar una
+  idea o comparar con el CM actual.
+
+Regla
+  No usar como fuente de producción. El historial de portables/CM recientes
+  está en 11-cm/historial/.

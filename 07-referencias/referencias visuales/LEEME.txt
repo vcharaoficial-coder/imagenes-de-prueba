@@ -1,0 +1,11 @@
+referencias visuales
+====================
+
+Aquí están las 12 referencias oficiales del set de trabajo
+(seleccionadas bajo estándares de calidad).
+
+  ancla-estilo-oc01-3x4.png  → Image 1 (estilo / shape language)
+  imagen-1.png … imagen-11.png → Images 2–12 según el manifiesto del CM
+
+Archivos extra (12.png, 13.webp, …) son material auxiliar; no forman parte
+del núcleo de las 12 salvo que se promuevan a propósito.

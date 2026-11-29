@@ -1,0 +1,12 @@
+05-borradores
+=============
+
+Qué es
+  Zona de experimentos y borradores antes de promover algo al CM activo.
+
+Para qué sirve
+  Probar textos de skill, fichas o reglas nuevas sin ensuciar 11-cm/activo.
+
+Regla
+  Lo que pase QA se mueve a 11-cm/activo (o historial). Lo descartado puede
+  ir a 06-archivo o borrarse.

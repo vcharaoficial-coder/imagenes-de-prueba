@@ -1,0 +1,16 @@
+03-referencias
+==============
+
+Qué es
+  Espacio para subsets curados opcionales (anatomía, escenas, etc.).
+
+Para qué sirve
+  Separar colecciones pequeñas hechas a propósito, sin mezclarlas con el
+  set principal de 07 ni con el corpus grande de 08.
+
+Estado
+  Puede estar vacío o casi vacío. El set de trabajo diario de las 12 refs
+  vive en 07-referencias/, no aquí.
+
+Regla
+  Solo meter aquí material ya filtrado y con un propósito claro.

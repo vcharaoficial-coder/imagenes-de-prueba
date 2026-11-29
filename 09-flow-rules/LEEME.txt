@@ -1,0 +1,13 @@
+09-flow-rules
+=============
+
+Qué es
+  Reglas y notas auxiliares para motores tipo Flow / Nano Banana
+  (comportamiento del generador, límites, trucos de prompt).
+
+Para qué sirve
+  Guardar aprendizajes específicos del motor sin hinchar el CM.
+  Si una regla se vuelve estable, se incorpora al Cerebro Maestro.
+
+Regla
+  Aquí = laboratorio de motor. CM activo = 11-cm/activo/.

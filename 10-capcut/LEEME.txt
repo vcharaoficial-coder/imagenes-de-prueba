@@ -1,0 +1,13 @@
+10-capcut
+=========
+
+Qué es
+  Pack / export pensado para CapCut (skill empaquetada, md, zip, guías).
+
+Para qué sirve
+  Subir o pegar una versión usable en CapCut sin arrastrar todo el workspace.
+  La fuente de verdad sigue siendo 11-cm/activo/.
+
+Regla
+  Antes de reempaquetar, sincronizar con el CM activo.
+  No editar solo el pack CapCut y olvidar el cerebro.

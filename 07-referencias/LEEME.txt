@@ -1,0 +1,37 @@
+07-referencias
+==============
+
+Qué es
+  Biblioteca de referencias visuales del proyecto FPE, puestas y seleccionadas
+  por mí bajo estándares de calidad (nitidez, estilo 2D plano, utilidad para
+  generar OCs, sin basura ni hojas sucias).
+
+Aquí viven las 12 referencias de trabajo
+  Carpeta principal:  referencias visuales/
+
+  Orden / set de las 12:
+    1.  ancla-estilo-oc01-3x4.png   — ancla de estilo (OC propio, no cast)
+    2.  imagen-1.png
+    3.  imagen-2.png
+    4.  imagen-3.png
+    5.  imagen-4.png
+    6.  imagen-5.png
+    7.  imagen-6.png
+    8.  imagen-7.png
+    9.  imagen-8.png
+    10. imagen-9.png
+    11. imagen-10.png
+    12. imagen-11.png
+
+  El CM usa Image 1 = ancla de estilo. Las imagen-N se adjuntan solo cuando
+  aportan un rasgo concreto (manifiesto / protocolo de refs del CM).
+
+Otras subcarpetas
+  refs-preparadas/     — anclas limpias, recortes, sets dorados
+  frames-heaven-says/  — frames útiles extraídos de video (estudio de estilo)
+  FPE NORMAL / FPE UTILES / OTRAS… — material adicional de apoyo
+
+Regla
+  No mezclar aquí el corpus masivo de Fandom (eso es 08).
+  No sustituir las 12 por descargas externas sin revisión de calidad.
+  Calidad > cantidad.

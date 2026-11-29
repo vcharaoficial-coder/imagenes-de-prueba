@@ -1,17 +1,14 @@
-Export Claude — carpeta lista: /mnt/trabajo-aislado/SKILLS/CLAUDE
+CLAUDE
+======
 
-Las URLs de export requieren sesión iniciada en claude.ai.
-Desde aquí (sin cookies) solo bajaba HTML de login, no los ZIP reales.
+Qué es
+  Exportaciones y material de conversaciones / skills usadas con Claude
+  (zips, manifests, plantillas extraídas).
 
-Qué hacer (rápido):
-1. En el navegador, con sesión abierta en Claude, abrí cada export_url
-   del export-manifest.json (o usá la página de descarga del export).
-2. Guardá los 5 ZIP en ESTA carpeta con estos nombres:
-   - light_metadata-000.zip
-   - memories-000.zip
-   - feedback-000.zip
-   - frames-000.zip
-   - conversations-000.zip
-3. Avisame y los descomprimo / organizo.
+Para qué sirve
+  Backup y consulta de charlas o skills enviadas a Claude.
+  No es el CM de producción.
 
-Importante: cada link caduca en ~24h y a veces tras un solo uso.
+Regla
+  La skill activa está en 11-cm/activo/.
+  Esto es archivo de intercambio con Claude, no fuente canónica.

@@ -1,0 +1,18 @@
+11-cm
+=====
+
+Qué es
+  Casa del Cerebro Maestro (CM): brain + portable + ficha.
+
+Estructura
+  activo/     — versión en uso (hoy: v7.0 salvo que se promueva otra)
+  historial/  — v3…v6 y portables viejos (solo consulta)
+  README.md   — mapa detallado del CM
+
+Para qué sirve
+  Pensar con el brain, compilar la salida con el portable, rellenar ficha.
+  Export CapCut/Claude: el .txt del brain en activo/.
+
+Regla
+  Nunca pegar brain ni portable dentro del prompt de imagen.
+  Al subir de versión: mover el activo actual a historial/vN.
