@@ -1,0 +1,19 @@
+12-resultados
+=============
+
+Qué es
+  Carpeta para guardar las imágenes / salidas finales generadas
+  (resultados listos para revisar, compartir o archivar).
+
+Para qué sirve
+  Meter aquí lo que salga de CREAR / EDITAR / CM cuando quieras
+  conservarlo fuera del laboratorio de QA (04-pruebas/resultados).
+
+Cómo usarla
+  1. Copia o guarda la imagen en esta carpeta.
+  2. Usa un nombre claro (ej. fpe-oc-nombre-fecha.png).
+  3. Sube al hub con: ./subir-a-github.sh "mensaje"
+
+Nota
+  Git no guarda carpetas vacías: el archivo .gitkeep mantiene
+  la carpeta en el repo hasta que haya resultados reales.

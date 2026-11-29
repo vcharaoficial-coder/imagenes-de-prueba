@@ -28,6 +28,7 @@ Cada carpeta tiene un `LEEME.txt` con su función. Resumen:
 | `08-IA referencias/` | Corpus grande (estudio; no sustituye a 07) |
 | `09-flow-rules/` | Reglas Flow / NB auxiliares |
 | `10-capcut/` | Pack CapCut |
+| `12-resultados/` | **Salidas finales** (imágenes generadas a guardar/compartir) |
 | `CLAUDE/` | Export / charlas Claude |
 
 ## Estado actual
