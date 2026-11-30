@@ -5,7 +5,7 @@ Qué es
   Casa del Cerebro Maestro (CM): brain + portable + ficha.
 
 Estructura
-  activo/     — versión en uso (hoy: v7.0 salvo que se promueva otra)
+  activo/     — versión en uso (hoy: v7.1 salvo que se promueva otra)
   historial/  — v3…v6 y portables viejos (solo consulta)
   README.md   — mapa detallado del CM
 

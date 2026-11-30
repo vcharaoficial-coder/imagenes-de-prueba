@@ -1,0 +1,9 @@
+v7.2 — RECHAZADA (no usar como activo)
+
+Motivo (benchmark 2026-11-29 en 12-resultados/):
+- v7.0: mismo OC, estilo FPE plano, fidelidad alta y estable.
+- v7.2: inventa demasiados rasgos (outfits distintos, labels, bolsos,
+  parches, hatching, tipografía) y se aleja del estilo FPE por lejos.
+
+Activo oficial: v7.1 en 11-cm/activo/
+Evidencia: SKILLS/12-resultados/v7.0/ y SKILLS/12-resultados/v7.2/

@@ -1,6 +1,6 @@
-FPE-CM v7.0 — PORTABLE (compilador de salida)
+FPE-CM v7.1 — PORTABLE (compilador de salida)
 No pegar este archivo en el prompt de imagen.
-Pensar con el CEREBRO MAESTRO (FPE-CM-v7.0-brain.txt). Entregar SOLO §0.
+Pensar con el CEREBRO MAESTRO (FPE-CM-v7.1-brain.txt). Entregar SOLO §0.
 
 ══════════════════════════════════════
 0. SALIDA OBLIGATORIA
@@ -12,95 +12,103 @@ Pensar con el CEREBRO MAESTRO (FPE-CM-v7.0-brain.txt). Entregar SOLO §0.
    - Image 3 = [png o ninguno]
 3) Un único bloque ```text ... ``` con el prompt EN.
 
-Jerarquía (§1.4 CM): 1 estilo/paleta/anti-contradicción > 2 ficha >
-3 anatomía > 4 consistencia re-toma > 5 micros. Ref solo aporta rasgo.
-Resolver matriz §1.5. Modos: Crear / Re-toma / Busto / Fix / Portable (§9 CM).
-Si casi bueno → FIX quirúrgico (§10), no regenerar todo.
+Jerarquía (CM §1): 1 estilo/paleta/anti-contradicción > 2 ficha >
+3 anatomía/silueta > 4 consistencia re-toma > 5 micros. Ref solo aporta rasgo.
+Modos: Crear (estudiante/profesor/criatura) / Dúo / Re-toma / Busto / Fix (§5.2 CM).
+Si casi bueno → FIX quirúrgico (Plantilla C), no regenerar todo.
+Nunca inventar rasgos, outfits, labels, bolsos, parches o texto no pedidos.
 
 ══════════════════════════════════════
-1. ANTI-CONTRADICCIÓN + PALETA v7 (mínimo)
+1. ANTI-CONTRADICCIÓN + PALETA v7.1 (mínimo)
 ══════════════════════════════════════
 Prohibido en EN (ni negado): paper, cutout, craft, origami, sticker, collage,
 scrapbook, worksheet, notebook, cel-shaded, low-poly, anime, 3D, gradient,
-soft shadow, tongue, pink, boxy, teeth, eyelashes, none, nombre completo serie.
+soft shadow, tongue, pink, boxy, teeth, eyelashes, sketch, draw, none,
+nombre completo serie.
 Usar: "FPE art style". Sin cast ni nombres de archivo. Solo Image N + rasgo.
+Outline: "single crisp uniform-weight outline … closed flat geometric polygon
+shapes, zero double lines" (nunca "sketchy" / "vector-like").
 
 MAIN:
-- Fondo/base: off-white #E1E1DF
-- Piel: off-white #E1E1DF (default) | muted cool medium-gray #7D7B80
-- Oscuro: muted dark charcoal-plum #3A3340 (default) | muted dark slate-navy #2F3952
-- Inside outline: muted cool medium-gray #7D7B80
-- Sombra: muted teal-gray #8B9E9C
-Micros (máx. 3): #9CB9BB #9CA2B8 #A89EB9 #B79EB4 #B89EA4 #B79E9A #BBABA1 #B9B89F #A5BB9F #9BB9A8
-Cara/boca: nunca micro-rosa. "teeth" solo en preset sonrisa-dientes; nunca en FINAL:.
-Preferible: sonrisa-abierta-formas (“triangular shapes”).
-Piel #7D7B80 → contornos externos cara/manos en #3A3340 (o #2F3952).
-Balance: ~50% #E1E1DF · ~35% oscuro · ~10% sombra/separación · ≤5% micros.
-Sombras: anclar “on the neck and lower clothing”. Lados: viewer-left/right.
-Pelo: largo exacto (jaw/shoulder/hip/mid-back). Marca flequillo si aplica (§3.3).
-Oscuro+oscuro: línea #7D7B80 en cintura. Botas: flat soles, no folded cuff.
-Nunca HEX viejos v6. Vetadas: paper-cutout, paper grain, sticker rim, glossy…
-Afirmativo; FINAL: corto sin contradecir el cuerpo.
+- Fondo: paper gray #DBDCD7 (alt clara: bone white #DFDFDD)
+- Piel clara: bone white #DFDFDD
+- Piel gris: muted steel #7C7D83 (alt: slate gray #6C6B74)
+- Oscuro: plum charcoal #312B3B (alt: slate ink #3D3744)
+- Línea interna clara: bone white #DFDFDD o muted steel #7C7D83
+- Sombra: dusty sage #839395
+Micros: máx. 3 del catálogo CM §2.3. Cara/boca: nunca micro-rosa.
+"teeth" solo en preset sonrisa-dientes; nunca en FINAL:.
+Piel gris + pelo #DFDFDD → candado: "skin tone strictly muted steel #7C7D83
+on face, neck, hands, and legs, clearly darker than the bone white #DFDFDD
+hair and sclera" + contornos externos en #312B3B.
+Balance: ~50% claros · ~35% oscuro · ~10% sombra/separación · ≤5% micros.
+Sombras: anclar zona exacta (ej. neck + lower clothing). Lados: viewer-left/right.
+Pelo: largo exacto (jaw/shoulder/hip/mid-back). Craneal=ninguno → "smooth clean crown".
+Oscuro+oscuro: línea #DFDFDD/#7C7D83 en cintura. Botas: flat soles, zero heel, no cuff.
+Afirmativo; FINAL: corto sin contradecir el cuerpo. Cero invención extra.
 
 ══════════════════════════════════════
-2. FICHA CREAR v7.0
+2. FICHA CREAR v7.1
 ══════════════════════════════════════
-- Rol:
+- Rol / arquetipo (estudiante / profesor / criatura):
 - Vibra / actitud:
-- Piel (clara #E1E1DF / gris #7D7B80):
-- Pelo (preset + color + tope):
-- Cuernos / orejas / antena:
+- Piel (clara #DFDFDD / gris #7C7D83 / #6C6B74):
+- Pelo (preset + color + largo exacto):
+- Marca en flequillo (ninguna / marca-vertical-centro / marca-diagonal-lado):
+- Cuernos / orejas / antena / nota / pin:
 - Ojos:
 - Modificador de pupila:
 - Cejas:
 - Boca:
 - Sombra en cara (sí / no):
-- Ropa (3–4) o arquetipo:
+- Ropa (3–4 polígonos lisos):
 - Manos:
 - Objeto-extremidad:
-- Zapatos:
-- Pose:
-- Complexión:
+- Zapatos (botas-bajas / botas-altas / calcetines-rayas):
+- Pose (viewer-left/right + equilibrio):
+- Complexión (estudiante / profesor / criatura):
 - Unión cabeza-cuerpo (a / b):
-- HEX oscuro (#3A3340 / #2F3952):
+- HEX oscuro (#312B3B / #3D3744):
 - Micro-colores (máx. 3):
 - Accesorios / cola:
 - Texto:
-- Cortes de sombra (2 o 3):
+- Cortes de sombra (2 o 3 + zona exacta):
 - Adjuntos extra (máx. 2):
 
-Defaults: piel clara · pelo medio #E1E1DF · sin craneal · relajado-recto ·
-pupila normal · cejas neutras · boca neutra-recta · sin sombra cara ·
-estandar-angular · sin objeto-extremidad · botas-bajas · frontal-estatica ·
-alta-delgada · cabeza a · #3A3340 · sin micros · sin accesorios · sin texto ·
-2 cortes · Image 1 = ancla-estilo-oc01-3x4.png.
+Defaults: piel clara · pelo shoulder-length #DFDFDD · sin craneal ·
+relajado-recto · pupila normal · cejas neutras · boca neutra-recta ·
+sin sombra cara · estandar-angular · sin objeto-extremidad · botas-bajas ·
+frontal-estatica · estudiante · cabeza a · #312B3B · sin micros ·
+sin accesorios · sin texto · 2 cortes (neck + lower clothing) ·
+Image 1 = ancla-estilo-oc01-3x4.png.
 
-Refs: imagen-1 botas/manos · imagen-2 uniforme · imagen-4 brazo oscuro ·
-imagen-9 polo/marca · imagen-10 UN rasgo · imagen-11 UN rasgo. Nunca imagen-6.
+Refs: imagen-1 botas/manos · imagen-2 uniforme · imagen-3 compás ·
+imagen-4 brazos oscuros · imagen-9 polo/marca · imagen-10 UN rasgo ·
+imagen-11 UN rasgo. Un rasgo por imagen. Máx. 3 adjuntos totales.
 
 ══════════════════════════════════════
-3. PLANTILLA EN
+3. PLANTILLA EN (MODO CREAR — Plantilla A)
 ══════════════════════════════════════
 Image 1: art style and shape language ONLY, not the character.
 [Image 2: full-body reference for X ONLY. Do not copy face, hair, clothes or identity.]
 [Image 3: full-body reference for Y ONLY. Do not copy face, hair, clothes or identity.]
 
-Create ONE original character in FPE art style, full body, centered, vertical 3:4, plain solid background in off-white #E1E1DF, clean empty backdrop. [Si hay texto: Text: "[TEXTO EXACTO]".]
+Create ONE original character in FPE art style, full body, centered, vertical 3:4, plain solid background in paper gray #DBDCD7, clean empty backdrop. [Si hay texto: Text: "[TEXTO EXACTO]".]
 
-POSE & PROPORTIONS: [PROPORCIONES §2.1], [POSE §2.3]. Hair: [PELO + LARGO]. Clothes: 3 or 4 big flat geometric polygons. Two hard diagonal shadow cuts in muted teal-gray #8B9E9C on the neck and lower clothing, 100% solid opaque fills.
+POSE & PROPORTIONS: [ARCHETYPE BUILD], [POSE + viewer-left/right]. Hair: [PELO + LARGO]. Clothes: 3 or 4 big flat geometric polygons. Two hard diagonal shadow cuts in dusty sage #839395 placed strictly on [ZONAS], 100% solid opaque fills.
 
-STYLE & COLOR: Flat angular geometric shapes, 100% solid flat color fills only, medium outline in [OSCURO NOMBRE + HEX]. Background off-white #E1E1DF. Skin in [PIEL NOMBRE + HEX]. One dark [OSCURO NOMBRE + HEX] for all dark fills and outlines. Micro-colors: [NOMBRE + HEX list / omitted]. Accessories: [NOMBRE + HEX / omitted]. Smooth clean surfaces. Thin muted cool medium-gray #7D7B80 lines only to separate overlapping dark clothing or dark fingers.
+STYLE & COLOR: Single crisp uniform-weight outline in [OSCURO NOMBRE + HEX] with closed flat geometric polygon shapes, zero double lines, 100% solid flat color fills only. Background paper gray #DBDCD7. [SKIN RULE / CONTRAST LOCK]. One dark [OSCURO NOMBRE + HEX] for all dark fills and outlines. Micro-colors: [list / omitted]. Accessories: [list / omitted]. Thin bone white #DFDFDD or muted steel #7C7D83 inner lines ONLY to separate overlapping dark clothing folds and dark fingers.
 
-HEAD: [color + pelo + largo], [craneal], [marca flequillo].
-FACE: [OJOS] [PUPILA], [CEJAS]; [BOCA]. [Si sombra: Hard muted teal-gray #8B9E9C shadow cut cast by the bangs across the upper face.]
+HEAD: [color + pelo + largo], [craneal / smooth clean crown], [marca].
+FACE: [piel lock], [OJOS] [PUPILA], [CEJAS]; [BOCA]. [Si sombra: Hard dusty sage #839395 shadow cut cast cleanly across the upper half of the face below the bangs.]
 HEAD-BODY: [a / b].
-CLOTHES: [3-4 polígonos lisos; band vs badge].
-HANDS: [§2.2; si LIMB-OBJECT en un brazo, solo el brazo libre].
+CLOTHES: [3-4 polígonos lisos].
+HANDS: [preset].
 [LIMB-OBJECT si aplica.]
-SHOES: [§2.4, o bota única si pluma].
+SHOES: [botas planas].
 [TAIL / ACCESSORIES si aplica.]
 
-FINAL: one character, one dark tone, fluid angular silhouette, big simple shapes, 100% solid flat opaque colors, no pure black, no extra people[si no hay texto: , no letters or numbers].
+FINAL: one character, one dark tone, single crisp uniform outline, closed geometric polygons, fluid angular silhouette, 100% solid flat opaque colors, no pure black, no extra people[si no hay texto: , no letters or numbers].
 (Si sonrisa-dientes: no escribir "teeth" en FINAL.)
 
-Pegar líneas EN de presets desde el CM (módulos 2–5). No inventar párrafos.
+Pegar líneas EN de presets desde el CM (§4). No inventar párrafos ni detalles extra.

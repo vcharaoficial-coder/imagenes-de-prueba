@@ -6,7 +6,7 @@ Aquí vive el sistema CM (cerebro + portable + ficha). No dejar portables suelto
 
 ```
 11-cm/
-  activo/          ← versión en uso (hoy: v7.0)
+  activo/          ← versión en uso (hoy: v7.1)
   historial/       ← v3…v6 y NB-corta (solo consulta)
   README.md        ← este archivo
 ```
@@ -15,9 +15,9 @@ Aquí vive el sistema CM (cerebro + portable + ficha). No dejar portables suelto
 
 | Archivo estable | También como | Rol |
 |-----------------|--------------|-----|
-| `activo/brain.txt` (+ `.md`) | `FPE-CM-v7.0-brain.*` | Mega cerebro / pensar |
-| `activo/portable.txt` | `FPE-CM-v7.0-portable.txt` | Compilar salida §6 |
-| `activo/ficha-crear.txt` | `FPE-ficha-crear-v7.0.txt` | Plantilla de ficha |
+| `activo/brain.txt` (+ `.md`) | `FPE-CM-v7.1-brain.*` | Mega cerebro / pensar |
+| `activo/portable.txt` | `FPE-CM-v7.1-portable.txt` | Compilar salida §6 |
+| `activo/ficha-crear.txt` | `FPE-ficha-crear-v7.1.txt` | Plantilla de ficha |
 
 Cursor sincroniza desde `activo/` hacia `~/.cursor/skills/fpe-cartoon-studio/`.
 
@@ -30,4 +30,7 @@ No editar el historial salvo para archivar. Al subir de versión: mover el activ
 
 ## Export CapCut / Claude
 
-Subir `activo/FPE-CM-v7.0-brain.txt` (o `brain.txt`). No auto-copiar a Música.
+Subir `activo/FPE-CM-v7.1-brain.txt` (o `brain.txt`). No auto-copiar a Música.
+
+
+Nota: v7.2 rechazada por drift de estilo (ver 12-resultados y historial/v7.2-rechazada/).

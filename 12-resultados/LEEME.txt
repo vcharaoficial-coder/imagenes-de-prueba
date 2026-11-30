@@ -9,8 +9,14 @@ Para qué sirve
   Meter aquí lo que salga de CREAR / EDITAR / CM cuando quieras
   conservarlo fuera del laboratorio de QA (04-pruebas/resultados).
 
+Benchmark 2026-11-29
+  v7.0/  — fidelidad FPE alta, OC consistente, estilo plano estable.
+  v7.2/  — inventa demasiado (outfits/labels/bolsos/parches), se aleja
+           del estilo FPE. → NO adoptar.
+  Decisión: activo oficial = CM v7.1.
+
 Cómo usarla
-  1. Copia o guarda la imagen en esta carpeta.
+  1. Copia o guarda la imagen en esta carpeta (o en v7.0/ / v7.2/ si es benchmark).
   2. Usa un nombre claro (ej. fpe-oc-nombre-fecha.png).
   3. Sube al hub con: ./subir-a-github.sh "mensaje"
 

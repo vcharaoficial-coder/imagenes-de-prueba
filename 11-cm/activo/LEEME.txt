@@ -1,9 +1,12 @@
-FPE-CM ACTIVO = v7.0
+FPE-CM ACTIVO = v7.1 (estable)
 
 Usar:
-- brain.txt / FPE-CM-v7.0-brain.txt  → pensar
-- portable.txt / FPE-CM-v7.0-portable.txt → salida al usuario
-- ficha-crear.txt / FPE-ficha-crear-v7.0.txt → plantilla
+- brain.txt / FPE-CM-v7.1-brain.txt  → pensar
+- portable.txt / FPE-CM-v7.1-portable.txt → salida al usuario
+- ficha-crear.txt / FPE-ficha-crear-v7.1.txt → plantilla
+
+v7.0 → ../historial/v7.0/
+v7.2 → NO adoptar (benchmark 12-resultados/v7.0 vs v7.2: inventa demasiado y se aleja del estilo FPE).
 
 Nunca pegar brain ni portable dentro del prompt de imagen.
 Ver ../README.md

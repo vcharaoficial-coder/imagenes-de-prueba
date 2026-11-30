@@ -16,7 +16,7 @@ Cada carpeta tiene un `LEEME.txt` con su función. Resumen:
 
 | Carpeta | Para qué |
 |---------|----------|
-| `11-cm/activo/` | **CM en uso** (brain + portable + ficha). Hoy: **v7.0** |
+| `11-cm/activo/` | **CM en uso** (brain + portable + ficha). Hoy: **v7.1** (estable) |
 | `11-cm/historial/` | CM/portables viejos (v3–v6, NB-corta) |
 | `01-skill-en-desarrollo/` | Material legacy del skill modular (pre-CM) |
 | `02-revisiones/` | Auditorías, checklists, changelogs |
@@ -33,7 +33,7 @@ Cada carpeta tiene un `LEEME.txt` con su función. Resumen:
 
 ## Estado actual
 
-- **Activo:** `11-cm/activo/` → FPE-CM **v7.0**
+- **Activo:** `11-cm/activo/` → FPE-CM **v7.1**
 - **Cursor:** `~/.cursor/skills/fpe-cartoon-studio/` (router + sync del activo)
 - **Workspace preferido:** esta carpeta `SKILLS` en el disco montado en `/run/media/vchara/…`  
   Nota: `/mnt/trabajo-aislado/SKILLS` puede fallar si ese mount está roto; usar esta ruta.
@@ -45,6 +45,11 @@ Cada carpeta tiene un `LEEME.txt` con su función. Resumen:
 3. Documentar en `02-revisiones/` si el cambio es grande
 4. Al subir versión: mover activo → `11-cm/historial/vN` y dejar solo la nueva en `activo/`
 5. Sync a Cursor (`brain.txt`, `portable`, `ficha`, `SKILL.md`)
+
+## Benchmark estilo
+
+- Evidencia en `12-resultados/v7.0/` vs `12-resultados/v7.2/`.
+- **v7.1** = activo estable. **v7.2** inventa demasiado y se aleja del FPE → no adoptar.
 
 ## Reglas
 

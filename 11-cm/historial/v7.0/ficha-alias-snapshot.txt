@@ -1,0 +1,24 @@
+FICHA FPE (MODO CREAR - CM v7.0)
+- Rol / arquetipo (estudiante / profesor / criatura): 
+- Vibra / actitud: 
+- Piel (clara #E1E1DF / gris #7D7B80): 
+- Pelo (corto / medio / laminas / largo / salvaje / coletas + color + largo exacto jaw/shoulder/hip/mid-back): 
+- Marca en flequillo (ninguna / marca-vertical-centro / marca-diagonal-lado + MICRO HEX): 
+- Cuernos / orejas / antena (ninguno / cuernos-pequenos / cuernos-grandes / orejas-puntiagudas / orejas-caidas / espiral): 
+- Ojos (relajado-recto / afilado-confiado / grande-expresivo / cansado-serio / felino / intenso-abierto / entrecerrado-molesto): 
+- Modificador de pupila (normal / pupila-espiral / pupila-estrella / pupila-punto): 
+- Cejas (neutras / enojadas / preocupadas / arqueadas): 
+- Boca (neutra-recta / sonrisa-simple / smirk-ladeada / boca-gatuna / mueca-ondulada / boca-triangulo / sonrisa-abierta-formas / sonrisa-dientes): 
+- Sombra en cara por flequillo (sí / no): 
+- Ropa (3–4 polígonos lisos; full-width chest band vs left-chest badge si aplica): 
+- Manos (estandar-angular / garra-afilada / oscura-garra / sosteniendo-util): 
+- Objeto-extremidad (ninguno / lapiz / regla / pincel / pluma): 
+- Zapatos (botas-bajas / botas-altas): 
+- Pose (frontal-estatica / manos-cintura / asimetrica-relajada): 
+- Unión cabeza-cuerpo (a / b): 
+- HEX oscuro (#3A3340 / #2F3952): 
+- Micro-colores HEX (máx. 3 / ninguno): 
+- Accesorios / cola: 
+- Texto: 
+- Cortes de sombra (2; zona default: neck + lower clothing): 
+- Adjuntos extra además de Image 1 (máx. 2; un rasgo por imagen): 
