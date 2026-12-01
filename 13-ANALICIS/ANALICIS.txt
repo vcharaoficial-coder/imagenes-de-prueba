@@ -1,0 +1,70 @@
+No está lista y no sustituye a la v7.1. El texto se critica solo en el criterio 16: no se aprueba por cantidad de módulos. Comparado con v1–v7.1, esto vuelve a abrir fallos que ya pagamos en imagen.
+
+Lo que sí está bien
+El cerebro no va dentro del prompt. La salida al usuario es corta: interpretación, roles de las referencias, bloque en inglés, pendientes.
+El estilo no pisa la identidad. Lo no dicho no se convierte en permiso para inventar. UNSPECIFIED no es AUTO.
+El FIX pide región, defecto y lo que se queda. Eso es mejor que el “conserva el 95 %” de v7.1.
+Recoge R05: sin props, sin badges, sin editar la hoja de conceptos, largo de pelo, viewer-left / viewer-right, HEX repetido.
+Se declara borrador. v7.2 sigue rechazada. No finge haber visto las referencias.
+Fallos graves
+1. La arquitectura es el experimento de los cubos, más grande. En 2026-11-21, Nano Banana con cubos largos en memoria sacó doble cara, estrella en el ojo y guantes. El mismo encargo, con el prompt corto y sin memoria, salió limpio. Aquí el cerebro de una generación incluye Core, cinco dimensiones por atributo, perfiles, SCV, SRE, CSS, CRP de ocho fases, STS, SPRS, SIAS, AIF con TRACE_ID, FHS, SWO y dos procesos aún sin aprobar. El propio documento dice en 2.6 y en el hallazgo A que la complejidad tiene que servir y que no hay procesos autónomos. Después construye un plano de control de software. Un solo modelo no ejecuta eso. O lo ignora, o se le cuela al inglés. Las dos cosas ya pasaron.
+
+2. Afloja justo las reglas que mantuvieron el estilo en el benchmark. El documento dice recuperar la especificidad de v7.0. La skill, en §5.2 y §5.3, deja de imponer cabeza flotante, manos grandes, botas planas, pocos polígonos, dos sombras ancladas, un solo ink y tope de tres microcolores. La paleta #DBDCD7 / #DFDFDD / #312B3B / #7C7D83 / #839395 pasa a “biblioteca orientativa”. En 12-resultados/, v7.0 mantiene el mismo personaje plano. v7.2, con más libertad, inventa outfits, labels, bolsos y hatching. Soltar esos candados es el camino de v7.2, no el de v7.0.
+
+3. El tope de tres microcolores no es un consejo. Desde v3.5 es cupo del usuario. R05: con el cupo cerrado, el motor respeta 3/3 o 1/1. Cuando el cupo se abre, aparecen el cuarto color: lengua morada, rubor rojo, pointer marrón, lanyard “STAFF”. “Si la ficha pide más, respétala” vale solo para un rasgo de identidad explícito. Si el campo está vacío, el default sigue siendo cero micros y un solo oscuro. Aquí ese default desaparece.
+
+4. La lista de palabras vetadas deja de ser obligatoria en el único motor que usamos. paper, cutout, craft, sketch, draw, boxy, none, teeth, eyelashes y el nombre completo de la serie están vetadas desde v3.1 porque el motor las dibuja. v1 las pedía (“paper cutout, sticker, torn edge”) y por eso se reescribió en v2. Decir que no son prohibiciones universales, con target_model: Nano Banana 2.1, las convierte otra vez en opcionales. En este motor siguen siendo duras. “Inglés técnico natural” y “prompt fluido, sin plantilla rígida” es el otro lado del mismo fallo: v7.0 y v7.1 funcionan porque el inglés sale de presets cerrados, no de prosa libre.
+
+5. LEGO Parts es permiso de invención con otro nombre. “Si no hay preset, diseña una pieza compatible” es lo que v7.2 hizo con cada toma. Los presets de v5–v7.1 existen para que el compilador pegue una línea ya probada. Una pieza nueva se diseña solo si la ficha trae el rasgo. Si no lo trae, no se diseña.
+
+6. ADAPT reabre CONVERTIR. CONVERTIR se quitó en v4.5. El caso Purple se cerró como punto muerto: el motor editaba la hoja, inventaba corbata, botas de dos tonos y props. El parche de R05 (“crea una imagen nueva, no edites la hoja”) está en §9, pero el modo vuelve sin plantilla cerrada ni los overrides que aquel caso exigió.
+
+7. Referencias: roles bien, límite mal. Separar estilo, identidad, pose y ropa es correcto, y no fiarse del nombre de archivo también. Falta el tope. Con 10 referencias el motor falló dos veces. Con 5 funcionó. Desde v5, Image 1 es el ancla OC-01 y el máximo real es 3. Esta skill no fija ni el ancla ni el máximo. “Usa las referencias aprobadas como autoridad” sin atlas inspeccionado deja el estilo vacío, y el vacío lo rellena el modelo.
+
+8. No hay compilador corto ni ejemplo. v6 separó cerebro y portable porque el manual no es la salida. Esta skill es las dos cosas: 532 líneas, sin un caso ficha → estados → bloque inglés. El checklist de §10 pregunta si el prompt es específico. No hay una plantilla que obligue a serlo. v7.0 sí la tenía.
+
+Contradicciones dentro de los dos archivos
+“Recuperar prompts específicos de v7.0” y, a la vez, quitar los candados que hacían esos prompts específicos.
+“No inventar” y, a la vez, LEGO libre, micros sin tope y paleta no obligatoria cuando la ficha calla.
+“Complejidad proporcional” y, a la vez, ASCS + AIF + FHS + SWO en cada personaje.
+R05 está en “medidas a considerar”. En el historial esas medidas ya son parches, no ideas.
+La discrepancia R06 (v7.0 activo) contra el LEEME (v7.1) ya está cerrada: R06 es la reorganización del 28. El activo es v7.1.
+Nota por su propia rúbrica (solo sobre el texto, sin imágenes nuevas)
+Criterio	Nota	Por qué
+Fidelidad FPE
+2
+Sueltan la anatomía y la paleta que el benchmark sostuvo
+Identidad de ficha
+3
+El principio es bueno; LEGO y el color lo agujerean
+Prompt específico
+2
+Plantilla flexible, cero ejemplo compilado
+Arquetipos variados
+3
+Abrir arquetipos sirve; sin default se inventa
+Referencias
+2
+Roles sí, tope y ancla no
+Color y geometría
+2
+Paleta y cupo pasan a opcionales
+Control de invención
+2
+Se enuncia y se desarma
+Modos
+3
+FIX mejora; ADAPT reabre CONVERTIR
+Simplicidad
+1
+Más pesada que los cubos que ya perdieron el A/B
+Sin contradicciones
+1
+El documento y la skill se pisan
+Nano Banana 2.1
+2
+R05 queda en “considerar”
+Otros motores
+—
+No es el encargo
+No entra a 11-cm/activo/. Si se reescribe, el corte es este: un portable corto con la paleta v7.1, un solo ink, tres micros como máximo, tres referencias como máximo, Image 1 = ancla, palabras vetadas duras, presets en vez de LEGO, y FIX por región. ASCS, AIF, FHS y SWO se quedan fuera del archivo que compila.
